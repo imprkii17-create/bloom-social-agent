@@ -40,4 +40,4 @@ jobs:
         run: bloom report --days "$DAYS"
       - name: Save report
         if: always()
-        run: 'scripts/commit-back.sh "bloom-agent: weekly report" reports state'
+        run: 'bash scripts/commit-back.sh "bloom-agent: weekly report" reports state'

@@ -49,7 +49,7 @@ jobs:
         run: bloom validate
       - name: Save converted images
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: 'scripts/commit-back.sh "bloom-agent: prepare media" posts'
+        run: 'bash scripts/commit-back.sh "bloom-agent: prepare media" posts'
 
   website:
     name: Build & check the website
@@ -74,7 +74,7 @@ jobs:
         run: bloom seo --quick --offline
       - name: Save the built website (Netlify deploys this commit)
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: 'scripts/commit-back.sh "bloom-agent: build website" site/public'
+        run: 'bash scripts/commit-back.sh "bloom-agent: build website" site/public'
 
   review:
     name: Claude review of draft posts (optional)

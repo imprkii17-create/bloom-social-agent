@@ -43,4 +43,4 @@ jobs:
         run: bloom bot poll
       - name: Save approvals made in Telegram
         if: always()
-        run: 'scripts/commit-back.sh "bloom-agent: changes from Telegram" posts'
+        run: 'bash scripts/commit-back.sh "bloom-agent: changes from Telegram" posts'

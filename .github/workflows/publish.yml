@@ -57,4 +57,4 @@ jobs:
           fi
       - name: Save post status
         if: always()
-        run: 'scripts/commit-back.sh "bloom-agent: publish results" posts'
+        run: 'bash scripts/commit-back.sh "bloom-agent: publish results" posts'

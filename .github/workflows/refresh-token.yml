@@ -38,4 +38,4 @@ jobs:
         run: bloom refresh-token
       - name: Save token expiry date (not the token)
         if: success()
-        run: 'scripts/commit-back.sh "bloom-agent: token refreshed" state'
+        run: 'bash scripts/commit-back.sh "bloom-agent: token refreshed" state'

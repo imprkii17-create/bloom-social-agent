@@ -52,4 +52,4 @@ jobs:
         run: bloom marketing $NO_AI
       - name: Save the brief and reports
         if: always()
-        run: 'scripts/commit-back.sh "bloom-agent: weekly marketing brief" reports state marketing'
+        run: 'bash scripts/commit-back.sh "bloom-agent: weekly marketing brief" reports state marketing'
