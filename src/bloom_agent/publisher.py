@@ -164,7 +164,8 @@ class Publisher:
         tz = self.s.timezone
         now_utc = now.astimezone(UTC)
         quota_left: int | None = None
-        for post in due_posts(posts, now, tz):
+        posted_new = False  # at most one new post per run, so a run that comes hours late doesn't post a burst
+        for post in sorted(due_posts(posts, now, tz), key=lambda p: p.scheduled_utc(tz)):
             # The user re-approved a post that had failed: give it a fresh set of attempts.
             if post.result.attempts >= self.s.max_attempts and not dry_run:
                 post.result.attempts = 0
@@ -207,6 +208,11 @@ class Publisher:
                     report.add(post.id, platform.value, "dry-run", f"would publish {post.type.value}")
                 continue
 
+            feed = post.type != PostType.STORY  # stories don't crowd the grid, so they don't count
+            if posted_new and untouched and feed:
+                report.add(post.id, "all", "waiting", "one new post per run; the next run posts this one")
+                continue
+
             if Platform.INSTAGRAM in post.remaining_platforms() and quota_left is None:
                 try:
                     quota = self.ig.publishing_quota()
@@ -216,6 +222,8 @@ class Publisher:
             self._publish_post(post, now_utc, report, quota_left)
             if quota_left is not None and post.result.instagram is not None:
                 quota_left -= 1
+            if feed and untouched and (post.result.instagram is not None or post.result.facebook is not None):
+                posted_new = True
         return report
 
     def _publish_post(self, post: Post, now_utc: datetime, report: PublishReport, quota_left: int | None) -> None:

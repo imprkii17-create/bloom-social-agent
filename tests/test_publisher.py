@@ -92,7 +92,7 @@ def test_not_due_and_drafts_are_untouched(settings: Settings, make_post: Callabl
 @respx.mock
 def test_late_post_is_marked_missed_not_posted(settings: Settings, make_post: Callable[..., Path], ig_factory: Any) -> None:
     folder = make_post(scheduled_at="2026-10-19 09:00")
-    report = publisher(settings, ig_factory).run(at(settings, "2026-10-19 18:00"))
+    report = publisher(settings, ig_factory).run(at(settings, "2026-10-20 10:00"))  # 25 hours late
     assert report.outcomes[0].status == "missed"
     assert load_post(folder / "post.yaml").status == Status.MISSED
     assert not respx.mock.calls
@@ -582,3 +582,19 @@ def test_regular_post_has_no_ai_label(settings: Settings, make_post: Callable[..
     publisher(settings, ig_factory).run(at(settings, "2026-10-19 18:31"))
     sent = dict(httpx.QueryParams(routes["create"].calls[0].request.content.decode()))
     assert "is_ai_generated" not in sent
+
+
+@respx.mock
+def test_hours_late_run_still_posts_but_only_one_post(
+    settings: Settings, make_post: Callable[..., Path], ig_factory: Any
+) -> None:
+    """GitHub sometimes runs the scheduled job hours late: post, but never a burst of several posts at once."""
+    first = make_post("2026-10-19-a", scheduled_at="2026-10-19 08:30")
+    second = make_post("2026-10-19-b", scheduled_at="2026-10-19 13:00")
+    mock_media_ok(respx.mock)
+    routes = mock_ig_happy(respx.mock)
+    report = publisher(settings, ig_factory).run(at(settings, "2026-10-19 15:00"))  # 6.5 h after the first
+    assert load_post(first / "post.yaml").status == Status.PUBLISHED
+    assert load_post(second / "post.yaml").status == Status.APPROVED  # waits for the next run
+    assert any(o.status == "waiting" for o in report.outcomes)
+    assert routes["publish"].call_count == 1
