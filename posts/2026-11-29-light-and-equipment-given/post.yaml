@@ -1,5 +1,5 @@
 id: 2026-11-29-light-and-equipment-given
-status: approved
+status: skipped
 type: image
 platforms:
 - instagram
@@ -9,5 +9,5 @@ media:
 caption_file: caption.txt
 alt_text: 'Bloom Models grafika: A fény és a felszerelés adott. Profi stúdió Budapest V. kerületében,
   a Szent István-bazilika közelében, vagy otthonról is dolgozhatsz.'
-notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
-  by the marketing agent (studio).
+notes: 'Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (studio). Skipped 1 Dec: not posted 27–29 Nov, similar posts this week.'

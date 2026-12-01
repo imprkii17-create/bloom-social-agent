@@ -441,3 +441,13 @@ def test_workflows_run_shell_scripts_through_bash() -> None:
         for line in wf.read_text(encoding="utf-8").splitlines():
             m = _re.search(r"run:\s*'?([^'\s]+\.sh)\b", line)
             assert not m, f"{wf.name}: call it as `bash {m.group(1)}`" if m else ""
+
+
+def test_python_runs_shell_scripts_through_bash() -> None:
+    """The publish checkpoint must not depend on the script's executable bit either."""
+    import re as _re
+
+    src = Path(__file__).resolve().parents[1] / "src"
+    for py in src.rglob("*.py"):
+        text = py.read_text(encoding="utf-8")
+        assert not _re.search(r"\[\s*str\(script\)", text), f"{py.name}: run scripts as ['bash', str(script), ...]"

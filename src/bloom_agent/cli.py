@@ -154,7 +154,7 @@ def _git_checkpoint(settings: Settings) -> Callable[[Post], None]:
 
     def checkpoint(post: Post) -> None:
         subprocess.run(
-            [str(script), f"bloom-agent: publishing {post.id}", "posts"],
+            ["bash", str(script), f"bloom-agent: publishing {post.id}", "posts"],  # works without the exec bit
             cwd=settings.repo_root, check=True, timeout=180,
         )
 

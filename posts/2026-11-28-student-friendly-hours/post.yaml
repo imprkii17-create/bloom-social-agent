@@ -3,11 +3,12 @@ status: approved
 type: image
 platforms:
 - instagram
-scheduled_at: 2026-11-28 08:30
+scheduled_at: 2026-12-05 19:30
 media:
 - image.jpg
 caption_file: caption.txt
 alt_text: 'Világos hátterű Bloom Models grafika: Óra, vizsga, munka? Összefér. Online modell munka, ami
   az órarendedhez igazodik.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
-  by the marketing agent (flexibility).
+  by the marketing agent (flexibility). Rescheduled 1 Dec (not posted 27–29 Nov while the agent couldn't
+  save).

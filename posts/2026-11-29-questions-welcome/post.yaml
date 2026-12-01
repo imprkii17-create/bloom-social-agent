@@ -3,10 +3,10 @@ status: approved
 type: image
 platforms:
 - instagram
-scheduled_at: 2026-11-29 08:30
+scheduled_at: 2026-12-01 19:30
 media:
 - image.jpg
 caption_file: caption.txt
 alt_text: 'Világos hátterű Bloom Models grafika: Kérdésed van? Válaszolunk. Valódi csapat, valódi válaszok.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
-  by the marketing agent (people).
+  by the marketing agent (people). Rescheduled 1 Dec (not posted 27–29 Nov while the agent couldn't save).

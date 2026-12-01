@@ -1,5 +1,5 @@
 id: 2026-11-28-realistic-goal-not-promise
-status: approved
+status: skipped
 type: image
 platforms:
 - instagram
@@ -9,5 +9,5 @@ media:
 caption_file: caption.txt
 alt_text: 'Bloom Models grafika: Reális cél, nem ígéret. Havi 2000 € felett, a bevétel akár 80%-a a tiéd.
   A kereset változó, nem garantált.'
-notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
-  by the marketing agent (earnings).
+notes: 'Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (earnings). Skipped 1 Dec: not posted 27–29 Nov, similar posts this week.'

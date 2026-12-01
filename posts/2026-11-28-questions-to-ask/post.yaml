@@ -1,5 +1,5 @@
 id: 2026-11-28-questions-to-ask
-status: approved
+status: skipped
 type: image
 platforms:
 - instagram
@@ -9,5 +9,5 @@ media:
 caption_file: caption.txt
 alt_text: 'Bloom Models grafika: 4 kérdés, amit tegyél fel nekünk. A lista a munka helyéről, a kifizetésről,
   a heti órákról és az adatkezelésről szól.'
-notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
-  by the marketing agent (how-it-works).
+notes: 'Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (how-it-works). Skipped 1 Dec: not posted 27–29 Nov, similar posts this week.'
