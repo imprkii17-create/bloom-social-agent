@@ -1,5 +1,5 @@
 id: 2026-11-29-questions-welcome
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -10,3 +10,6 @@ caption_file: caption.txt
 alt_text: 'Világos hátterű Bloom Models grafika: Kérdésed van? Válaszolunk. Valódi csapat, valódi válaszok.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (people). Rescheduled 1 Dec (not posted 27–29 Nov while the agent couldn't save).
+result:
+  attempts: 0
+  last_error: 'Missed: scheduled 2026-12-01 19:30, checked 1006 min late'
