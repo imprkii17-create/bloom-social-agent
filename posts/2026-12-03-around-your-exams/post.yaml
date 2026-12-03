@@ -11,3 +11,7 @@ alt_text: Világos, krémszínű grafika a „Vizsgák mellett is beosztható”
   5 órás blokkos beosztás említésével.
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (flexibility).
+result:
+  attempts: 1
+  last_error: API access blocked. (code 200/5258005) [trace Ayeh5D95VtVuNMkOZAVLuom]
+  last_attempt_at: '2026-12-03T13:35:26+00:00'

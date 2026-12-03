@@ -1,5 +1,5 @@
 id: 2026-12-02-photo-only-on-form
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -11,3 +11,6 @@ alt_text: Sötét szilvaszínű grafika, rajta a „Fotót csak az űrlapon kér
   a jelentkezés adatvédelméről.
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (discretion & safety).
+result:
+  attempts: 0
+  last_error: 'Missed: scheduled 2026-12-02 13:00, checked 1535 min late'

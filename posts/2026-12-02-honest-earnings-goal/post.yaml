@@ -1,5 +1,5 @@
 id: 2026-12-02-honest-earnings-goal
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -11,3 +11,6 @@ alt_text: Szilvaszínű háttér előtt a „Mennyit lehet valójában keresni?�
   reális cél és a 80%-os részesedés, a kereset változó, nem garantált.
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (earnings).
+result:
+  attempts: 0
+  last_error: 'Missed: scheduled 2026-12-02 19:30, checked 1145 min late'
