@@ -1,0 +1,13 @@
+id: 2026-12-09-training-from-first-stream
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-09 08:30
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Világos hátterű grafika a következő szöveggel: Az első streamtől veled vagyunk. Ingyenes betanítás,
+  nem kell tapasztalat.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (support).

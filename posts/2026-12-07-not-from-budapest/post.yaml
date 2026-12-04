@@ -1,0 +1,13 @@
+id: 2026-12-07-not-from-budapest
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-07 13:00
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Lista grafika a Nem budapesti vagy? címmel: segítünk az utazásban és a szállásban, otthonról
+  is lehet dolgozni, és az otthoni stúdiót együtt építjük.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (how-it-works).

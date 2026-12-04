@@ -1,0 +1,13 @@
+id: 2026-12-13-no-photos-in-dms
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-13 19:30
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Mély szilva hátterű grafika arany kiemeléssel. A felirat: Nem kérünk fotót üzenetben. A jelentkezés
+  az űrlapon történik.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (discretion).
