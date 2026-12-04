@@ -1,31 +1,47 @@
 # Experiments the marketing agent runs and evaluates. You can edit or stop any of them.
-# The first three are the October launch campaigns (see the campaign plan). Log their results per channel in
-# marketing/funnel.yaml (by_source and spend), so the agent can compare cost per application.
 experiments:
 - id: 20261015-referral
   title: Referral program "Ajánld a Bloomot"
-  hypothesis: People referred by someone they trust apply more often and start more often than any paid channel, at a
-    cost only paid after a referred person actually starts.
+  hypothesis: People referred by someone they trust apply more often and start more often than any paid channel,
+    at a cost only paid after a referred person actually starts.
   metric: applications and starts with a referrer or ref:<code> source; bonus paid per start
   start: '2026-10-15'
   end: '2026-11-12'
-  status: running
-  result: ''
+  status: inconclusive
+  result: End date 2026-11-12 has passed. The only funnel week logged (W42) shows 0 referral applications and 0
+    bonus spend; weeks 43 onward were never logged. No conclusion until the form's 'Who referred you?' answers are
+    logged. Needs your decision on bonus terms and whether to promote it.
 - id: 20261016-google-search
   title: Google Search ads, Budapest, about 300 Ft a day
-  hypothesis: People already searching for online modelling or flexible work in Budapest apply at a cost per
-    application below 10,000 Ft.
+  hypothesis: People already searching for online modelling or flexible work in Budapest apply at a cost per application
+    below 10,000 Ft.
   metric: applications with source google / cpc / okt-search; spend; cost per application
   start: '2026-10-16'
   end: '2026-11-13'
-  status: running
-  result: ''
+  status: inconclusive
+  result: End date 2026-11-13 has passed. W42 shows 0 google_ads applications and 0 spend, and later weeks aren't
+    logged, so cost per application can't be calculated. The one application came from 'other' (found the site online).
+    Log spend and applications per source, or confirm whether the ads ever ran.
 - id: 20261019-meta-ads
   title: Facebook + Instagram ads (Ads Manager, Employment category), 7 days at about $2 a day
-  hypothesis: A clean recruitment ad (no faces, no earnings figures) gets approved and brings link clicks and at least
-    one application at a cost per application below 10,000 Ft. If Meta rejects it, we stop paid Meta and stay organic.
+  hypothesis: A clean recruitment ad (no faces, no earnings figures) gets approved and brings link clicks and at
+    least one application at a cost per application below 10,000 Ft. If Meta rejects it, we stop paid Meta and stay
+    organic.
   metric: ad approved or rejected; link clicks; applications with source meta / paid / okt-meta; spend
   start: '2026-10-19'
   end: '2026-10-25'
+  status: inconclusive
+  result: End date 2026-10-25 has passed. There is no record of whether Meta approved or rejected the ad, and W42
+    shows 0 meta_ads applications and 0 spend. Please record the approval status and spend; the Meta advertising
+    policy for this category should be checked before any new paid test.
+- id: 20261204-4
+  title: „Modellkedés” kifejezések a főoldali GYIK-ban
+  hypothesis: If the first FAQ entry names the searched phrases "streaming modellkedés" and "online modellkedés",
+    the site gains impressions and a better position for those queries, which now sit at positions 10.8–21.8 with
+    no clicks.
+  metric: Search Console impressions, clicks and average position for "stream modellkedés", "streaming modellkedés",
+    "online modellkedés", "streaming modell"
+  start: '2026-12-04'
+  end: '2027-01-01'
   status: running
   result: ''

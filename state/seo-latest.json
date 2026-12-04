@@ -1,11 +1,11 @@
 {
- "created": "2026-11-13T09:37+01:00",
+ "created": "2026-12-04T17:22+01:00",
  "live": true,
  "scores": {
-  "Website": 100,
+  "Website": 82,
   "Speed": 100,
   "Google Search": 94,
-  "Instagram": 93,
+  "Instagram": 98,
   "AI search": 100
  },
  "findings": [
@@ -13,18 +13,45 @@
    "area": "Google Search",
    "severity": "warning",
    "code": "not-indexed",
-   "title": "Google hasn't indexed this page: URL is unknown to Google",
+   "title": "Google hasn't indexed this page: Discovered - currently not indexed",
    "detail": "last crawl: never",
    "fix": "In Search Console use URL inspection → Request indexing. New sites take days to weeks.",
    "page": "https://bloommodels.hu/en/"
   },
   {
-   "area": "Instagram",
+   "area": "Website",
    "severity": "warning",
-   "code": "ig-nothing-approved",
-   "title": "Nothing approved for the next 7 days",
-   "detail": "0 draft(s) waiting",
-   "fix": "Approve drafts (or merge the agent's weekly pull request) so the account stays active.",
+   "code": "job-expiring",
+   "title": "The Google for Jobs listing expires in 27 days",
+   "detail": "validThrough 2026-12-31",
+   "fix": "Extend job_posting.valid_through in site/src/site.yaml if still hiring.",
+   "page": "https://bloommodels.hu/"
+  },
+  {
+   "area": "Website",
+   "severity": "warning",
+   "code": "job-expiring",
+   "title": "The Google for Jobs listing expires in 27 days",
+   "detail": "validThrough 2026-12-31",
+   "fix": "Extend job_posting.valid_through in site/src/site.yaml if still hiring.",
+   "page": "https://bloommodels.hu/en/"
+  },
+  {
+   "area": "Website",
+   "severity": "warning",
+   "code": "www-unreachable",
+   "title": "www.bloommodels.hu doesn't work",
+   "detail": "ReadTimeout: The read operation timed out",
+   "fix": "Add the CNAME record for www at Rackhost (see SETUP.md).",
+   "page": ""
+  },
+  {
+   "area": "Instagram",
+   "severity": "info",
+   "code": "ig-no-reels",
+   "title": "No Reels planned",
+   "detail": "",
+   "fix": "Reels are what Instagram shows to people who don't follow you yet. Aim for 1–2 a week.",
    "page": ""
   },
   {
@@ -32,7 +59,7 @@
    "severity": "info",
    "code": "ig-profile-error",
    "title": "Couldn't read the Instagram profile",
-   "detail": "API access blocked. (code 200/5258005) [trace A0Hy7H9dKNd5jWgdYzfYUF9]",
+   "detail": "API access blocked. (code 200/5258005) [trace AW7Dz7ymmJ1_uwwiCesUiXZ]",
    "fix": "",
    "page": ""
   }
@@ -257,12 +284,12 @@
   {
    "url": "https://bloommodels.hu/",
    "strategy": "mobile",
-   "score": 97,
+   "score": 98,
    "lab": {
-    "lcp_ms": 963.0,
-    "cls": 0.0,
-    "tbt_ms": 0.0,
-    "fcp_ms": 963.0
+    "lcp_ms": 1546.0,
+    "cls": 0.002787361000544036,
+    "tbt_ms": 55.0,
+    "fcp_ms": 1546.0
    },
    "field_data": {},
    "opportunities": [],
@@ -271,12 +298,12 @@
   {
    "url": "https://bloommodels.hu/",
    "strategy": "desktop",
-   "score": 99,
+   "score": 100,
    "lab": {
-    "lcp_ms": 740.0,
-    "cls": 0.013658348681278529,
+    "lcp_ms": 383.0,
+    "cls": 0.0008875813252691387,
     "tbt_ms": 0.0,
-    "fcp_ms": 320.0
+    "fcp_ms": 383.0
    },
    "field_data": {},
    "opportunities": [],
@@ -287,10 +314,10 @@
    "strategy": "mobile",
    "score": 100,
    "lab": {
-    "lcp_ms": 960.0,
-    "cls": 0.02569082493642839,
+    "lcp_ms": 974.0,
+    "cls": 0.012421412533380709,
     "tbt_ms": 0.0,
-    "fcp_ms": 960.0
+    "fcp_ms": 974.0
    },
    "field_data": {},
    "opportunities": [],
@@ -301,10 +328,10 @@
    "strategy": "desktop",
    "score": 100,
    "lab": {
-    "lcp_ms": 528.5,
-    "cls": 0.013956484035633276,
+    "lcp_ms": 562.0,
+    "cls": 0.006899521262289054,
     "tbt_ms": 0.0,
-    "fcp_ms": 283.5
+    "fcp_ms": 274.0
    },
    "field_data": {},
    "opportunities": [],
@@ -312,149 +339,122 @@
   }
  ],
  "search": {
-  "start": "2026-10-14",
-  "end": "2026-11-10",
+  "start": "2026-11-04",
+  "end": "2026-12-01",
   "clicks": 13.0,
-  "impressions": 230.0,
-  "ctr": 0.05652173913043478,
-  "position": 11.230434782608695,
-  "prev_clicks": 2.0,
-  "prev_impressions": 5.0,
+  "impressions": 212.0,
+  "ctr": 0.06132075471698113,
+  "position": 12.514150943396226,
+  "prev_clicks": 10.0,
+  "prev_impressions": 125.0,
   "queries": [
    {
     "keys": [
      "streaming modell"
     ],
     "clicks": 1.0,
-    "impressions": 25.0,
-    "ctr": 0.04,
-    "position": 12.0
-   },
-   {
-    "keys": [
-     "online modellkedés"
-    ],
-    "clicks": 0.0,
-    "impressions": 20.0,
-    "ctr": 0.0,
-    "position": 20.0
-   },
-   {
-    "keys": [
-     "streaming modellkedés"
-    ],
-    "clicks": 0.0,
     "impressions": 18.0,
-    "ctr": 0.0,
-    "position": 12.0
+    "ctr": 0.05555555555555555,
+    "position": 14.944444444444445
    },
    {
     "keys": [
      "online modell munka"
     ],
     "clicks": 0.0,
-    "impressions": 13.0,
+    "impressions": 18.0,
     "ctr": 0.0,
-    "position": 12.461538461538462
+    "position": 13.166666666666666
    },
    {
     "keys": [
      "stream modellkedés"
     ],
     "clicks": 0.0,
-    "impressions": 13.0,
+    "impressions": 14.0,
     "ctr": 0.0,
-    "position": 10.153846153846153
+    "position": 10.785714285714286
+   },
+   {
+    "keys": [
+     "online modellkedés"
+    ],
+    "clicks": 0.0,
+    "impressions": 12.0,
+    "ctr": 0.0,
+    "position": 21.833333333333332
+   },
+   {
+    "keys": [
+     "streaming modellkedés"
+    ],
+    "clicks": 0.0,
+    "impressions": 12.0,
+    "ctr": 0.0,
+    "position": 14.166666666666666
    },
    {
     "keys": [
      "online modell"
     ],
     "clicks": 0.0,
-    "impressions": 11.0,
+    "impressions": 10.0,
     "ctr": 0.0,
-    "position": 20.727272727272727
-   },
-   {
-    "keys": [
-     "internetes modell"
-    ],
-    "clicks": 0.0,
-    "impressions": 9.0,
-    "ctr": 0.0,
-    "position": 24.333333333333332
-   },
-   {
-    "keys": [
-     "streaming models"
-    ],
-    "clicks": 0.0,
-    "impressions": 6.0,
-    "ctr": 0.0,
-    "position": 3.8333333333333335
+    "position": 24.7
    },
    {
     "keys": [
      "webcam modell"
     ],
     "clicks": 0.0,
-    "impressions": 5.0,
+    "impressions": 8.0,
     "ctr": 0.0,
-    "position": 22.0
+    "position": 15.125
    },
    {
     "keys": [
-     "modell munka budapest"
+     "internetes modell"
     ],
     "clicks": 0.0,
-    "impressions": 3.0,
+    "impressions": 6.0,
     "ctr": 0.0,
-    "position": 7.666666666666667
+    "position": 27.0
    },
    {
     "keys": [
      "webkamerás munka otthonról"
     ],
     "clicks": 0.0,
-    "impressions": 2.0,
+    "impressions": 6.0,
     "ctr": 0.0,
-    "position": 26.5
-   },
-   {
-    "keys": [
-     "bloom models"
-    ],
-    "clicks": 1.0,
-    "impressions": 1.0,
-    "ctr": 1.0,
-    "position": 1.0
+    "position": 19.5
    },
    {
     "keys": [
      "modell munka"
     ],
     "clicks": 0.0,
-    "impressions": 1.0,
+    "impressions": 5.0,
     "ctr": 0.0,
-    "position": 5.0
+    "position": 22.4
    },
    {
     "keys": [
-     "modellkedés budapest"
+     "modell munka budapest"
     ],
     "clicks": 0.0,
     "impressions": 1.0,
     "ctr": 0.0,
-    "position": 77.0
+    "position": 11.0
    },
    {
     "keys": [
-     "webcam studio budapest"
+     "webkamerás munka"
     ],
     "clicks": 0.0,
     "impressions": 1.0,
     "ctr": 0.0,
-    "position": 12.0
+    "position": 30.0
    }
   ],
   "pages": [
@@ -462,19 +462,19 @@
     "keys": [
      "https://bloommodels.hu/"
     ],
-    "clicks": 11.0,
-    "impressions": 164.0,
-    "ctr": 0.06707317073170732,
-    "position": 10.945121951219512
+    "clicks": 9.0,
+    "impressions": 116.0,
+    "ctr": 0.07758620689655173,
+    "position": 13.836206896551724
    },
    {
     "keys": [
      "https://bloommodels.hu/webkameras-modell-munka/"
     ],
-    "clicks": 2.0,
-    "impressions": 75.0,
-    "ctr": 0.02666666666666667,
-    "position": 13.186666666666667
+    "clicks": 4.0,
+    "impressions": 102.0,
+    "ctr": 0.0392156862745098,
+    "position": 11.549019607843137
    }
   ],
   "countries": [
@@ -483,18 +483,18 @@
      "hun"
     ],
     "clicks": 12.0,
-    "impressions": 226.0,
-    "ctr": 0.05309734513274336,
-    "position": 11.128318584070797
+    "impressions": 209.0,
+    "ctr": 0.05741626794258373,
+    "position": 12.411483253588516
    },
    {
     "keys": [
-     "cyp"
+     "rou"
     ],
     "clicks": 1.0,
     "impressions": 1.0,
     "ctr": 1.0,
-    "position": 4.0
+    "position": 1.0
    },
    {
     "keys": [
@@ -513,15 +513,6 @@
     "impressions": 1.0,
     "ctr": 0.0,
     "position": 8.0
-   },
-   {
-    "keys": [
-     "svk"
-    ],
-    "clicks": 0.0,
-    "impressions": 1.0,
-    "ctr": 0.0,
-    "position": 6.0
    }
   ],
   "striking_distance": [
@@ -530,64 +521,42 @@
      "streaming modell"
     ],
     "clicks": 1.0,
-    "impressions": 25.0,
-    "ctr": 0.04,
-    "position": 12.0
-   },
-   {
-    "keys": [
-     "online modellkedés"
-    ],
-    "clicks": 0.0,
-    "impressions": 20.0,
-    "ctr": 0.0,
-    "position": 20.0
-   },
-   {
-    "keys": [
-     "streaming modellkedés"
-    ],
-    "clicks": 0.0,
     "impressions": 18.0,
-    "ctr": 0.0,
-    "position": 12.0
+    "ctr": 0.05555555555555555,
+    "position": 14.944444444444445
    },
    {
     "keys": [
      "online modell munka"
     ],
     "clicks": 0.0,
-    "impressions": 13.0,
+    "impressions": 18.0,
     "ctr": 0.0,
-    "position": 12.461538461538462
+    "position": 13.166666666666666
    },
    {
     "keys": [
      "stream modellkedés"
     ],
     "clicks": 0.0,
-    "impressions": 13.0,
+    "impressions": 14.0,
     "ctr": 0.0,
-    "position": 10.153846153846153
+    "position": 10.785714285714286
+   },
+   {
+    "keys": [
+     "streaming modellkedés"
+    ],
+    "clicks": 0.0,
+    "impressions": 12.0,
+    "ctr": 0.0,
+    "position": 14.166666666666666
    }
   ],
   "low_ctr": [],
   "new_queries": [
-   "streaming modell",
-   "online modellkedés",
-   "streaming modellkedés",
-   "online modell munka",
-   "stream modellkedés",
-   "online modell",
-   "internetes modell",
-   "streaming models",
-   "webcam modell",
-   "modell munka budapest",
    "webkamerás munka otthonról",
-   "bloom models",
-   "modell munka",
-   "modellkedés budapest",
-   "webcam studio budapest"
+   "webkamerás munka"
   ]
  },
  "profile": {},
