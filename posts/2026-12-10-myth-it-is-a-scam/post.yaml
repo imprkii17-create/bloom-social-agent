@@ -1,0 +1,13 @@
+id: 2026-12-10-myth-it-is-a-scam
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-10 19:30
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Szöveges grafika a Tévhitek sorozatból: ez biztos átverés? Valódi stúdió Budapest V. kerületében,
+  valódi csapat, világos feltételek.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (people).
