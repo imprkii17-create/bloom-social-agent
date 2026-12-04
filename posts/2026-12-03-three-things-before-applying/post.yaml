@@ -1,5 +1,5 @@
 id: 2026-12-03-three-things-before-applying
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -13,5 +13,5 @@ notes: Hungarian image is published. For the English version, change media to [i
   by the marketing agent (how it works).
 result:
   attempts: 1
-  last_error: API access blocked. (code 200/5258005) [trace AiUDOPh0WZZbamFttP9sqRu]
+  last_error: 'Missed: scheduled 2026-12-03 13:00, checked 1222 min late'
   last_attempt_at: '2026-12-03T13:35:26+00:00'

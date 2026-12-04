@@ -1,5 +1,5 @@
 id: 2026-12-03-is-this-legit
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -11,3 +11,6 @@ alt_text: 'Szilvaszínű grafika „Nem átverés? Jogos kérdés.” címmel é
   havi kifizetés, ingyenes betanítás, 72 órán belüli válasz.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (people).
+result:
+  attempts: 0
+  last_error: 'Missed: scheduled 2026-12-03 19:30, checked 832 min late'

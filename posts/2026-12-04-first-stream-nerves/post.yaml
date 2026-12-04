@@ -10,3 +10,7 @@ caption_file: caption.txt
 alt_text: Világos grafika az „Izgulsz az első streamtől?” felirattal és a „Normális. Betanítunk.” üzenettel.
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (support & training).
+result:
+  attempts: 1
+  last_error: API access blocked. (code 200/5258005) [trace AhAHFnMbAauiTlsv6EEb_GY]
+  last_attempt_at: '2026-12-04T08:22:45+00:00'
