@@ -11,6 +11,6 @@ alt_text: 'Világos alapon rózsaszín-arany színátmenetes szöveg: Nincs buta
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (people).
 result:
-  attempts: 1
-  last_error: API access blocked. (code 200/5258005) [trace AXNEp2vGxE-IyISultVGCWj]
-  last_attempt_at: '2026-12-05T08:03:41+00:00'
+  attempts: 2
+  last_error: API access blocked. (code 200/5258005) [trace AecNCIh7YvRduY1JC-FdRmh]
+  last_attempt_at: '2026-12-05T17:07:08+00:00'
