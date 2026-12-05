@@ -11,3 +11,7 @@ alt_text: 'Bordó alapon négy soros lista a Bloom Models stúdiójáról: Budap
   fény és felszerelés, otthoni munka lehetősége, csak 18 év felett.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (the studio).
+result:
+  attempts: 1
+  last_error: API access blocked. (code 200/5258005) [trace AdOuVunVer8aMSrLFA1QS5v]
+  last_attempt_at: '2026-12-05T00:08:09+00:00'
