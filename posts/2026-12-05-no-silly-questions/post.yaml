@@ -1,5 +1,5 @@
 id: 2026-12-05-no-silly-questions
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -12,5 +12,5 @@ notes: Hungarian image is published. For the English version, change media to [i
   by the marketing agent (people).
 result:
   attempts: 2
-  last_error: API access blocked. (code 200/5258005) [trace AecNCIh7YvRduY1JC-FdRmh]
+  last_error: 'Missed: scheduled 2026-12-05 08:30, checked 942 min late'
   last_attempt_at: '2026-12-05T17:07:08+00:00'
