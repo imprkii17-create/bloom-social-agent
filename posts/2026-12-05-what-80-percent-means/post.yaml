@@ -1,5 +1,5 @@
 id: 2026-12-05-what-80-percent-means
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -13,5 +13,5 @@ notes: Hungarian image is published. For the English version, change media to [i
   by the marketing agent (earnings).
 result:
   attempts: 2
-  last_error: API access blocked. (code 200/5258005) [trace AGoc9hBrp0Yg3pNfA5BgZYX]
+  last_error: 'Missed: scheduled 2026-12-05 13:00, checked 962 min late'
   last_attempt_at: '2026-12-05T23:12:57+00:00'

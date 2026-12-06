@@ -13,6 +13,6 @@ notes: Hungarian image is published. For the English version, change media to [i
   by the marketing agent (flexibility). Rescheduled 1 Dec (not posted 27–29 Nov while the agent couldn't
   save).
 result:
-  attempts: 1
-  last_error: API access blocked. (code 200/5258005) [trace AQXeW3u3UYZFN7U6yUogoyd]
-  last_attempt_at: '2026-12-05T23:12:57+00:00'
+  attempts: 2
+  last_error: API access blocked. (code 200/5258005) [trace ARZvR0idMOZgpjU3hS6KliO]
+  last_attempt_at: '2026-12-06T04:02:28+00:00'
