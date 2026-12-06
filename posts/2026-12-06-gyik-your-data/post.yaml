@@ -12,6 +12,6 @@ alt_text: 'Bordó alapon GYIK lista az adatkezelésről: csak 18 év felett, egy
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (how it works).
 result:
-  attempts: 1
-  last_error: API access blocked. (code 200/5258005) [trace AL5ki7Piz_SN90ALno4EBtt]
-  last_attempt_at: '2026-12-06T13:16:46+00:00'
+  attempts: 2
+  last_error: API access blocked. (code 200/5258005) [trace AJ4o2sRIVmiASCHGhk2gI6c]
+  last_attempt_at: '2026-12-06T21:22:32+00:00'

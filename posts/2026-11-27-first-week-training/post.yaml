@@ -1,5 +1,5 @@
 id: 2026-11-27-first-week-training
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -13,5 +13,5 @@ notes: Hungarian image is published. For the English version, change media to [i
   by the marketing agent (support). Rescheduled 1 Dec (not posted 27–29 Nov while the agent couldn't save).
 result:
   attempts: 1
-  last_error: API access blocked. (code 200/5258005) [trace A6bIW6cHj0CgGRTFH0xvDXV]
+  last_error: 'Missed: scheduled 2026-12-06 08:30, checked 832 min late'
   last_attempt_at: '2026-12-06T13:16:46+00:00'

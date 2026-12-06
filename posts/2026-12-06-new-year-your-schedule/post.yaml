@@ -10,3 +10,7 @@ caption_file: caption.txt
 alt_text: 'Mély szilvaszínű háttéren fehér szöveg: Új év, a te beosztásod. Jelentkezés két perc, egy fotó.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (flexibility).
+result:
+  attempts: 1
+  last_error: API access blocked. (code 200/5258005) [trace ACBQM2k8LkGriBVMJWFhile]
+  last_attempt_at: '2026-12-06T21:22:32+00:00'
