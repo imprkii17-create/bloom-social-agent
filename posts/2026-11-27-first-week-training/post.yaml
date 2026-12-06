@@ -11,3 +11,7 @@ alt_text: 'Bloom Models grafika rózsaszín-arany színátmenettel: Nem kell tap
   pontban az első hét: ingyenes betanítás, nincs szükség tapasztalatra, 5 órás blokkok, barátságos csapat.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (support). Rescheduled 1 Dec (not posted 27–29 Nov while the agent couldn't save).
+result:
+  attempts: 1
+  last_error: API access blocked. (code 200/5258005) [trace A6bIW6cHj0CgGRTFH0xvDXV]
+  last_attempt_at: '2026-12-06T13:16:46+00:00'
