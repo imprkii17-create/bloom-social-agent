@@ -1,5 +1,5 @@
 id: 2026-12-06-new-year-your-schedule
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -12,5 +12,5 @@ notes: Hungarian image is published. For the English version, change media to [i
   by the marketing agent (flexibility).
 result:
   attempts: 2
-  last_error: API access blocked. (code 200/5258005) [trace AmoAe5ru4wx7rlJbQwYQcv3]
+  last_error: 'Missed: scheduled 2026-12-06 19:30, checked 1071 min late'
   last_attempt_at: '2026-12-07T02:51:22+00:00'
