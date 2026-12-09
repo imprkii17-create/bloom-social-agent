@@ -1,0 +1,12 @@
+id: 2026-12-08-you-choose-hours
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-08 08:30
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Grafika a következő szöveggel: Te választod az óráidat. Heti körülbelül 20 óra, 5 órás blokkokban.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (flexibility).

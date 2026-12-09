@@ -1,0 +1,13 @@
+id: 2026-12-13-who-is-this-for
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-13 13:00
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Fehér hátterű grafika négy ponttal arról, kinek szól az online modellkedés: diákoknak, munka
+  mellett vagy között lévőknek, szülőknek és tartalomkészítőknek. Csak 18 év felett.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (people).
