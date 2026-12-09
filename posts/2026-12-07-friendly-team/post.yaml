@@ -1,5 +1,5 @@
 id: 2026-12-07-friendly-team
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -10,3 +10,6 @@ caption_file: caption.txt
 alt_text: 'Világos hátterű grafika a következő szöveggel: Barátságos csapat, nulla nyomás. Te döntesz.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (people).
+result:
+  attempts: 0
+  last_error: 'Missed: scheduled 2026-12-07 08:30, checked 3449 min late'

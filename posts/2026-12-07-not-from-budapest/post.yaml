@@ -1,5 +1,5 @@
 id: 2026-12-07-not-from-budapest
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -11,3 +11,6 @@ alt_text: 'Lista grafika a Nem budapesti vagy? címmel: segítünk az utazásban
   is lehet dolgozni, és az otthoni stúdiót együtt építjük.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (how-it-works).
+result:
+  attempts: 0
+  last_error: 'Missed: scheduled 2026-12-07 13:00, checked 3179 min late'

@@ -1,5 +1,5 @@
 id: 2026-12-08-fear-of-being-recognised
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -11,3 +11,6 @@ alt_text: 'Grafika a következő szöveggel: Te döntöd el, ki mit lát. A töb
   maradnak.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (discretion).
+result:
+  attempts: 0
+  last_error: 'Missed: scheduled 2026-12-08 13:00, checked 1739 min late'
