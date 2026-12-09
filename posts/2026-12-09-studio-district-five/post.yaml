@@ -12,6 +12,6 @@ alt_text: 'Szöveges grafika a Bloom Models stúdiójáról: a stúdió Budapest
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (studio).
 result:
-  attempts: 1
-  last_error: API access blocked. (code 200/5258005) [trace A3GoBN0IQm0jz2bbU8GPGjm]
-  last_attempt_at: '2026-12-09T16:59:55+00:00'
+  attempts: 2
+  last_error: API access blocked. (code 200/5258005) [trace ALduZKEQSWbAWw_R6cb2DBU]
+  last_attempt_at: '2026-12-09T19:07:15+00:00'

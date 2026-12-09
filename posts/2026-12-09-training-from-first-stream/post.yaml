@@ -12,6 +12,6 @@ alt_text: 'Világos hátterű grafika a következő szöveggel: Az első streamt
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (support).
 result:
-  attempts: 1
-  last_error: API access blocked. (code 200/5258005) [trace Afs56PSWC0gsLoSWgzTDeWA]
-  last_attempt_at: '2026-12-09T16:59:55+00:00'
+  attempts: 2
+  last_error: API access blocked. (code 200/5258005) [trace AQ4SFe8Wpa56b_eQa6tiYKj]
+  last_attempt_at: '2026-12-09T19:07:15+00:00'
