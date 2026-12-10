@@ -1,5 +1,5 @@
 id: 2026-12-10-exam-season-flexible-income
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -11,9 +11,9 @@ alt_text: 'Világos hátterű grafika: vizsgák mellett is belefér, átlagosan 
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (flexibility).
 result:
+  instagram:
+    media_id: '17987032905124268'
+    permalink: https://www.instagram.com/p/DgxZqeLlGta/
+    published_at: '2026-12-10T14:46:17+00:00'
   attempts: 2
-  last_error: API access blocked. (code 200/5258005) [trace AnY5X6IbDHDdZ9EQYzRU7hJ]
   last_attempt_at: '2026-12-10T12:07:04+00:00'
-  ig_pending_container: '18130067284907050'
-  ig_pending_fingerprint: 9c20de120d757652
-  ig_attempt_started_at: '2026-12-10T14:46:17+00:00'
