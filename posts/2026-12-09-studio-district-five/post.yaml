@@ -1,5 +1,5 @@
 id: 2026-12-09-studio-district-five
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -13,5 +13,5 @@ notes: Hungarian image is published. For the English version, change media to [i
   by the marketing agent (studio).
 result:
   attempts: 2
-  last_error: API access blocked. (code 200/5258005) [trace ALduZKEQSWbAWw_R6cb2DBU]
+  last_error: 'Missed: scheduled 2026-12-09 13:00, checked 893 min late'
   last_attempt_at: '2026-12-09T19:07:15+00:00'

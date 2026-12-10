@@ -12,6 +12,6 @@ alt_text: 'Szöveges grafika a kifizetésről: havi kifizetés, a bevétel akár
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (earnings).
 result:
-  attempts: 1
-  last_error: API access blocked. (code 200/5258005) [trace AjJOUjPGx2fSxO-K6I0dm71]
-  last_attempt_at: '2026-12-09T19:07:15+00:00'
+  attempts: 2
+  last_error: API access blocked. (code 200/5258005) [trace AbO7xYepATlK1gkShLyZg5n]
+  last_attempt_at: '2026-12-10T02:53:30+00:00'

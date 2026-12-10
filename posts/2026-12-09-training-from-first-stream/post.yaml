@@ -1,5 +1,5 @@
 id: 2026-12-09-training-from-first-stream
-status: approved
+status: missed
 type: image
 platforms:
 - instagram
@@ -13,5 +13,5 @@ notes: Hungarian image is published. For the English version, change media to [i
   by the marketing agent (support).
 result:
   attempts: 2
-  last_error: API access blocked. (code 200/5258005) [trace AQ4SFe8Wpa56b_eQa6tiYKj]
+  last_error: 'Missed: scheduled 2026-12-09 08:30, checked 1163 min late'
   last_attempt_at: '2026-12-09T19:07:15+00:00'
