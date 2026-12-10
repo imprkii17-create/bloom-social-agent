@@ -11,6 +11,6 @@ alt_text: 'Világos hátterű grafika: vizsgák mellett is belefér, átlagosan 
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (flexibility).
 result:
-  attempts: 1
-  last_error: API access blocked. (code 200/5258005) [trace AbNNuZbv5kGv0bcF-GLvMy7]
-  last_attempt_at: '2026-12-10T08:07:01+00:00'
+  attempts: 2
+  last_error: API access blocked. (code 200/5258005) [trace AnY5X6IbDHDdZ9EQYzRU7hJ]
+  last_attempt_at: '2026-12-10T12:07:04+00:00'

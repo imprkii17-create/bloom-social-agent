@@ -11,3 +11,7 @@ alt_text: 'Listás grafika arról, mi az online modellkedés: online streamelés
   ingyenes betanítás, heti kb. 20 óra, csak 18 év felett.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (how-it-works).
+result:
+  attempts: 1
+  last_error: API access blocked. (code 200/5258005) [trace A4VXv4frRoJUe7J7g8-jy_O]
+  last_attempt_at: '2026-12-10T12:07:04+00:00'
