@@ -1,5 +1,5 @@
 id: 2026-12-10-faq-what-is-online-modeling
-status: approved
+status: failed
 type: image
 platforms:
 - instagram
@@ -12,6 +12,6 @@ alt_text: 'Listás grafika arról, mi az online modellkedés: online streamelés
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (how-it-works).
 result:
-  attempts: 2
-  last_error: API access blocked. (code 200/5258005) [trace A-gi3a0eG4l42FRwTd5KpfO]
-  last_attempt_at: '2026-12-10T15:50:52+00:00'
+  attempts: 3
+  last_error: API access blocked. (code 200/5258005) [trace AR-ws2YYtq9d7F_bFycuDVp]
+  last_attempt_at: '2026-12-10T17:58:06+00:00'
