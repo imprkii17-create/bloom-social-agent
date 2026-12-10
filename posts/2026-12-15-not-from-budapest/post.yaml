@@ -1,0 +1,13 @@
+id: 2026-12-15-not-from-budapest
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-15 13:00
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Világos hátterű Bloom Models grafika a következő szöveggel: Nem budapesti vagy? Így oldjuk
+  meg. Stúdió Budapest V. kerületében, segítség az utazásban és a szállásban, vagy otthonról.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (studio).

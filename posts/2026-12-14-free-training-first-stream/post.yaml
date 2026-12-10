@@ -1,0 +1,13 @@
+id: 2026-12-14-free-training-first-stream
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-14 13:00
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Sötét lila hátterű Bloom Models grafika a következő szöveggel: Ingyenes betanítás az első streamtől.
+  Tapasztalat nem kell.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (support-training).

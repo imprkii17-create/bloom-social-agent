@@ -1,0 +1,13 @@
+id: 2026-12-16-what-happens-to-my-data
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-16 13:00
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Sötétlila hátterű grafika, rajta a „Mi lesz az adataimmal?” kérdés és a válasz: a sikertelen
+  jelentkezéseket 12 hónapon belül töröljük.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (how-it-works).

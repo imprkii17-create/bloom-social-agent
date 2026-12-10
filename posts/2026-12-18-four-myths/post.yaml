@@ -1,0 +1,13 @@
+id: 2026-12-18-four-myths
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-18 13:00
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Grafika négy tévhittel és válasszal: nem kell tapasztalat, nincs fix beosztás, otthonról is
+  lehet, nincs nyomás.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (how-it-works).
