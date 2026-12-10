@@ -14,3 +14,6 @@ result:
   attempts: 2
   last_error: API access blocked. (code 200/5258005) [trace AnY5X6IbDHDdZ9EQYzRU7hJ]
   last_attempt_at: '2026-12-10T12:07:04+00:00'
+  ig_pending_container: '18130067284907050'
+  ig_pending_fingerprint: 9c20de120d757652
+  ig_attempt_started_at: '2026-12-10T14:46:17+00:00'
