@@ -74,7 +74,7 @@ def tell(settings: Settings, html: str) -> None:
 
 def ig_client(settings: Settings) -> InstagramClient:
     user_id, token = settings.require_instagram()
-    return InstagramClient(GraphClient(settings.ig_base, token), user_id)
+    return InstagramClient(GraphClient(settings.ig_base, token), user_id, via_facebook=settings.ig_via_facebook)
 
 
 def fb_client(settings: Settings) -> FacebookClient:
@@ -224,6 +224,14 @@ def cmd_refresh_token(settings: Settings, args: argparse.Namespace) -> int:
     from .github import GitHubError, set_actions_secret
     from .tokens import refresh_instagram_token, write_status
 
+    if settings.ig_via_facebook:
+        # System-user tokens from Unified login never expire, and Instagram's refresh endpoint rejects them.
+        # Record a far-off expiry so the dashboard stops warning about the old 60-day token.
+        from datetime import UTC, datetime
+
+        write_status(settings.repo_root, datetime(2100, 1, 1, tzinfo=UTC))
+        summary("### ✅ Nothing to refresh\n\nThe Instagram token is a system-user token that never expires.\n")
+        return 0
     try:
         _, token = settings.require_instagram()
         new = refresh_instagram_token(token)

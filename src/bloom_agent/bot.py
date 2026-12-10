@@ -519,7 +519,7 @@ def _live_snapshot(settings: Settings, now: datetime) -> dict[str, Any]:
         user_id, token = settings.require_instagram()
 
         def factory() -> InstagramClient:
-            return InstagramClient(GraphClient(settings.ig_base, token), user_id)
+            return InstagramClient(GraphClient(settings.ig_base, token), user_id, via_facebook=settings.ig_via_facebook)
 
     return build_snapshot(settings, now=now, fetcher=live_fetcher(), ig_factory=factory)
 

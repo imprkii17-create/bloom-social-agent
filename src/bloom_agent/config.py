@@ -75,7 +75,18 @@ class Settings:
     bot_max_usd_per_run: float = 0.5
 
     @property
+    def ig_via_facebook(self) -> bool:
+        """True for a Facebook-style token (system user / Unified login, starts with "EAA").
+
+        Those tokens only work on graph.facebook.com and never need refreshing; Instagram Login
+        tokens ("IGAA...") use graph.instagram.com and expire after 60 days.
+        """
+        return bool(self.ig_access_token and self.ig_access_token.startswith("EAA"))
+
+    @property
     def ig_base(self) -> str:
+        if self.ig_via_facebook:
+            return self.fb_base
         return f"https://graph.instagram.com/{self.graph_version}"
 
     @property

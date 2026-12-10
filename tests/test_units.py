@@ -377,3 +377,39 @@ def test_state_merge_keeps_person_edits(tmp_path: Path) -> None:
     published = ours.replace("status: approved", "status: published")
     merged = __import__("yaml").safe_load(merge_post_yaml(published, theirs, tmp_path))
     assert merged["status"] == "published"  # a real outcome is never lost
+
+
+def test_facebook_style_token_uses_facebook_graph(settings) -> None:
+    import dataclasses
+
+    import httpx
+    import respx
+
+    from bloom_agent.graph import GraphClient
+    from bloom_agent.instagram import InstagramClient
+
+    fb = dataclasses.replace(settings, ig_access_token="EAAZAtest", ig_user_id="17841427211489502")
+    assert fb.ig_via_facebook and fb.ig_base.startswith("https://graph.facebook.com/")
+    ig = dataclasses.replace(settings, ig_access_token="IGAAtest")
+    assert not ig.ig_via_facebook and ig.ig_base.startswith("https://graph.instagram.com/")
+
+    with respx.mock(assert_all_called=True) as router:
+        router.get(f"{fb.ig_base}/17841427211489502").mock(
+            return_value=httpx.Response(200, json={"id": "17841427211489502", "username": "bloommodelsagency"})
+        )
+        client = InstagramClient(GraphClient(fb.ig_base, "EAAZAtest"), "17841427211489502", via_facebook=True)
+        me = client.me()
+    assert me["username"] == "bloommodelsagency" and me["user_id"] == "17841427211489502"
+
+
+def test_refresh_skips_never_expiring_token(settings, tmp_path) -> None:
+    import argparse
+    import dataclasses
+    import json
+
+    from bloom_agent.cli import cmd_refresh_token
+    from bloom_agent.tokens import STATUS_FILE
+
+    fb = dataclasses.replace(settings, ig_access_token="EAAZAtest", repo_root=tmp_path)
+    assert cmd_refresh_token(fb, argparse.Namespace()) == 0
+    assert json.loads((tmp_path / STATUS_FILE).read_text())["expires_at"].startswith("2100-")

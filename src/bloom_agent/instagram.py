@@ -40,20 +40,33 @@ class InstagramClient:
         *,
         sleep: Callable[[float], None] = time.sleep,
         clock: Callable[[], float] = time.monotonic,
+        via_facebook: bool = False,
     ) -> None:
         self.g = graph
         self.ig_id = ig_user_id
+        # With a Facebook-style token there is no "me" for the Instagram account: ask for the IG user by ID.
+        self.via_facebook = via_facebook
         self._sleep = sleep
         self._clock = clock
 
     # ---- account ----------------------------------------------------------------------------------
 
     def me(self) -> dict[str, Any]:
+        if self.via_facebook:
+            return self._ig_user("id,username,followers_count,media_count")
         return self.g.get("me", {"fields": "user_id,username,account_type,followers_count,media_count"})
+
+    def _ig_user(self, fields: str) -> dict[str, Any]:
+        data = dict(self.g.get(self.ig_id, {"fields": fields}))
+        data.setdefault("user_id", data.get("id", self.ig_id))
+        data.setdefault("account_type", "BUSINESS")
+        return data
 
     def profile(self) -> dict[str, Any]:
         """Profile fields used by the Instagram SEO checks. Falls back to the basic fields if Meta refuses some."""
         try:
+            if self.via_facebook:
+                return self._ig_user("id,username,name,biography,website,followers_count,media_count")
             fields = "user_id,username,name,biography,website,account_type,followers_count,media_count"
             return self.g.get("me", {"fields": fields})
         except GraphError as exc:
