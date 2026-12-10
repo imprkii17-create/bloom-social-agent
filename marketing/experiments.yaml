@@ -44,4 +44,16 @@ experiments:
   start: '2026-12-04'
   end: '2027-01-01'
   status: running
+  result: 'Not finished yet (ends 2027-01-01). Baseline from the 10 Nov–7 Dec window, mostly before the change:
+    "streaming modellkedés" 4 impressions at position 10.5, "stream modellkedés" 6 at 13.2, "online modellkedés"
+    2 at 25.5, "streaming modell" 8 at 15.3, all with 0 clicks. Re-measure after 1 January.'
+- id: 20261210-5
+  title: 'Reel pilot: 1 Reel a week for 3 weeks'
+  hypothesis: Short studio and FAQ Reels reach people who don't follow us yet and lead to more profile visits than
+    feed posts alone.
+  metric: Non-follower reach and profile visits per Reel (read manually in the Instagram app while the API is blocked),
+    compared with the 2–4 week feed-post average
+  start: '2026-12-10'
+  end: '2026-12-31'
+  status: running
   result: ''
