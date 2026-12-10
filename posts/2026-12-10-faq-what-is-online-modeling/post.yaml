@@ -12,6 +12,6 @@ alt_text: 'Listás grafika arról, mi az online modellkedés: online streamelés
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (how-it-works).
 result:
-  attempts: 1
-  last_error: API access blocked. (code 200/5258005) [trace A4VXv4frRoJUe7J7g8-jy_O]
-  last_attempt_at: '2026-12-10T12:07:04+00:00'
+  attempts: 2
+  last_error: API access blocked. (code 200/5258005) [trace A-gi3a0eG4l42FRwTd5KpfO]
+  last_attempt_at: '2026-12-10T15:50:52+00:00'
