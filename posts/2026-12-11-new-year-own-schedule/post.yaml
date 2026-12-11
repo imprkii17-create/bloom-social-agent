@@ -1,5 +1,5 @@
 id: 2026-12-11-new-year-own-schedule
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Mély szilva hátterű grafika rózsaszín-arany átmenetes kiemelés
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (flexibility).
 result:
+  instagram:
+    media_id: '18089234651330425'
+    permalink: https://www.instagram.com/p/Dg0cTP6DArk/
+    published_at: '2026-12-11T19:07:03+00:00'
   attempts: 0
-  ig_pending_container: '18130318228907050'
-  ig_pending_fingerprint: 9768c81aece46641
-  ig_attempt_started_at: '2026-12-11T19:07:03+00:00'
