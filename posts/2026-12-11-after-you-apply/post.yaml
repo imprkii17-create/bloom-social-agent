@@ -1,5 +1,5 @@
 id: 2026-12-11-after-you-apply
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Listás grafika arról, mi történik a jelentkezés után: űrlap, �
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (how-it-works).
 result:
+  instagram:
+    media_id: '18437913718150819'
+    permalink: https://www.instagram.com/p/DgzsPKyD6yE/
+    published_at: '2026-12-11T12:07:05+00:00'
   attempts: 0
-  ig_pending_container: '18130236346907050'
-  ig_pending_fingerprint: 13006f5a0d896e81
-  ig_attempt_started_at: '2026-12-11T12:07:05+00:00'
