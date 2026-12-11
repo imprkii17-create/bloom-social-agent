@@ -71,4 +71,6 @@ disclaimer:
     - "\\bfügg\\b"
 
 # Always fine.
-always_ok: ["0", "100%"]
+always_ok: ["0", "100%",
+            # Address numbers in the privacy page / legal notice (controller and Netlify), not claims.
+            "1203", "10", "101", "575", "94105"]
