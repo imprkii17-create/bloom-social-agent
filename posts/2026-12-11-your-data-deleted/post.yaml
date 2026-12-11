@@ -10,3 +10,7 @@ caption_file: caption.txt
 alt_text: 'Világos hátterű grafika az adatvédelemről: a sikertelen jelentkezéseket 12 hónapon belül töröljük.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (discretion).
+result:
+  attempts: 1
+  last_error: API access blocked. (code 200/5258005) [trace AXNfU0RrcOCgVc3qDZ307VD]
+  last_attempt_at: '2026-12-11T08:07:21+00:00'
