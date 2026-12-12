@@ -1,5 +1,5 @@
 id: 2026-12-12-what-up-to-80-means
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Mély szilva hátterű grafika arany kiemeléssel. A felirat: Mit jel
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (earnings).
 result:
+  instagram:
+    media_id: '18130713988889278'
+    permalink: https://www.instagram.com/p/Dg3BGUDiSbO/
+    published_at: '2026-12-12T19:07:05+00:00'
   attempts: 0
-  ig_pending_container: '18130520278907050'
-  ig_pending_fingerprint: a7a07820828d6ae8
-  ig_attempt_started_at: '2026-12-12T19:07:05+00:00'
