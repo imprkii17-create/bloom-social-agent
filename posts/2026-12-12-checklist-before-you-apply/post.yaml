@@ -11,3 +11,8 @@ alt_text: 'Fehér hátterű ellenőrzőlista grafika négy ponttal: világos fel
   kifizetési rend, nincs nyomás.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (how-it-works).
+result:
+  attempts: 0
+  ig_pending_container: '18130448293907050'
+  ig_pending_fingerprint: 6f80325afda30cfc
+  ig_attempt_started_at: '2026-12-12T12:07:16+00:00'
