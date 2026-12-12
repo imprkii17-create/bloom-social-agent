@@ -1,9 +1,9 @@
 {
- "created": "2026-12-10T15:50+01:00",
+ "created": "2026-12-12T01:48+01:00",
  "live": true,
  "scores": {
   "Website": 88,
-  "Speed": 88,
+  "Speed": 100,
   "Google Search": 88,
   "Instagram": 98,
   "AI search": 100
@@ -14,7 +14,7 @@
    "severity": "warning",
    "code": "gsc-drop",
    "title": "Google impressions dropped by more than 30%",
-   "detail": "214 → 142",
+   "detail": "240 → 121",
    "fix": "Check indexing below and the latest site changes.",
    "page": ""
   },
@@ -28,28 +28,10 @@
    "page": "https://bloommodels.hu/en/"
   },
   {
-   "area": "Speed",
-   "severity": "warning",
-   "code": "lcp",
-   "title": "Main content appears after 3.3s on mobile (test run)",
-   "detail": "",
-   "fix": "Under 2.5s is 'good'. Usually: smaller hero image, fewer render-blocking files.",
-   "page": "https://bloommodels.hu/"
-  },
-  {
-   "area": "Speed",
-   "severity": "warning",
-   "code": "lcp",
-   "title": "Main content appears after 2.6s on mobile (test run)",
-   "detail": "",
-   "fix": "Under 2.5s is 'good'. Usually: smaller hero image, fewer render-blocking files.",
-   "page": "https://bloommodels.hu/en/"
-  },
-  {
    "area": "Website",
    "severity": "warning",
    "code": "job-expiring",
-   "title": "The Google for Jobs listing expires in 21 days",
+   "title": "The Google for Jobs listing expires in 19 days",
    "detail": "validThrough 2026-12-31",
    "fix": "Extend job_posting.valid_through in site/src/site.yaml if still hiring.",
    "page": "https://bloommodels.hu/"
@@ -58,7 +40,7 @@
    "area": "Website",
    "severity": "warning",
    "code": "job-expiring",
-   "title": "The Google for Jobs listing expires in 21 days",
+   "title": "The Google for Jobs listing expires in 19 days",
    "detail": "validThrough 2026-12-31",
    "fix": "Extend job_posting.valid_through in site/src/site.yaml if still hiring.",
    "page": "https://bloommodels.hu/en/"
@@ -75,9 +57,9 @@
   {
    "area": "Instagram",
    "severity": "info",
-   "code": "ig-profile-error",
-   "title": "Couldn't read the Instagram profile",
-   "detail": "API access blocked. (code 200/5258005) [trace AHDyAkI93u_2HdOy1pWFM6t]",
+   "code": "ig-post-seo",
+   "title": "1 upcoming post(s): The first 125 characters (what shows before '… more') have no search keyword (online modell, modellügynökség, budapest…).",
+   "detail": "2026-12-14-free-training-first-stream",
    "fix": "",
    "page": ""
   }
@@ -105,7 +87,7 @@
    "same_as": [
     "https://www.instagram.com/bloommodelsagency/"
    ],
-   "word_count": 1743,
+   "word_count": 1859,
    "faq_count": 7,
    "job_valid_through": "2026-12-31T23:59:59+01:00"
   },
@@ -131,7 +113,7 @@
    "same_as": [
     "https://www.instagram.com/bloommodelsagency/"
    ],
-   "word_count": 1972,
+   "word_count": 2096,
    "faq_count": 7,
    "job_valid_through": "2026-12-31T23:59:59+01:00"
   },
@@ -302,12 +284,12 @@
   {
    "url": "https://bloommodels.hu/",
    "strategy": "mobile",
-   "score": 92,
+   "score": 99,
    "lab": {
-    "lcp_ms": 3311.0,
-    "cls": 0.00365902486763719,
+    "lcp_ms": 2112.0,
+    "cls": 0.005193925686134205,
     "tbt_ms": 0.0,
-    "fcp_ms": 977.0
+    "fcp_ms": 957.0
    },
    "field_data": {},
    "opportunities": [],
@@ -318,10 +300,10 @@
    "strategy": "desktop",
    "score": 100,
    "lab": {
-    "lcp_ms": 554.0,
-    "cls": 0.05119452288029105,
+    "lcp_ms": 707.5,
+    "cls": 0.00786179446966819,
     "tbt_ms": 0.0,
-    "fcp_ms": 322.0
+    "fcp_ms": 317.0
    },
    "field_data": {},
    "opportunities": [],
@@ -330,12 +312,12 @@
   {
    "url": "https://bloommodels.hu/en/",
    "strategy": "mobile",
-   "score": 97,
+   "score": 100,
    "lab": {
-    "lcp_ms": 2565.0,
-    "cls": 0.02440719703946233,
+    "lcp_ms": 1097.0,
+    "cls": 0.002787361000544036,
     "tbt_ms": 0.0,
-    "fcp_ms": 998.0
+    "fcp_ms": 1097.0
    },
    "field_data": {},
    "opportunities": [],
@@ -346,10 +328,10 @@
    "strategy": "desktop",
    "score": 100,
    "lab": {
-    "lcp_ms": 477.0,
-    "cls": 0.003368113847649797,
+    "lcp_ms": 302.0,
+    "cls": 0.0001428002231253486,
     "tbt_ms": 0.0,
-    "fcp_ms": 288.0
+    "fcp_ms": 302.0
    },
    "field_data": {},
    "opportunities": [],
@@ -357,86 +339,59 @@
   }
  ],
  "search": {
-  "start": "2026-11-10",
-  "end": "2026-12-07",
-  "clicks": 13.0,
-  "impressions": 142.0,
-  "ctr": 0.09154929577464789,
-  "position": 13.492957746478874,
-  "prev_clicks": 13.0,
-  "prev_impressions": 214.0,
+  "start": "2026-11-12",
+  "end": "2026-12-09",
+  "clicks": 12.0,
+  "impressions": 121.0,
+  "ctr": 0.09917355371900827,
+  "position": 13.578512396694215,
+  "prev_clicks": 12.0,
+  "prev_impressions": 240.0,
   "queries": [
    {
     "keys": [
      "online modell munka"
     ],
     "clicks": 0.0,
-    "impressions": 10.0,
+    "impressions": 8.0,
     "ctr": 0.0,
-    "position": 14.6
+    "position": 14.875
    },
    {
     "keys": [
      "streaming modell"
     ],
     "clicks": 0.0,
-    "impressions": 8.0,
-    "ctr": 0.0,
-    "position": 15.25
-   },
-   {
-    "keys": [
-     "modell munka"
-    ],
-    "clicks": 0.0,
     "impressions": 6.0,
     "ctr": 0.0,
-    "position": 32.5
-   },
-   {
-    "keys": [
-     "stream modellkedés"
-    ],
-    "clicks": 0.0,
-    "impressions": 6.0,
-    "ctr": 0.0,
-    "position": 13.166666666666666
-   },
-   {
-    "keys": [
-     "webcam modell"
-    ],
-    "clicks": 0.0,
-    "impressions": 6.0,
-    "ctr": 0.0,
-    "position": 12.833333333333334
+    "position": 17.833333333333332
    },
    {
     "keys": [
      "webkamerás munka otthonról"
     ],
     "clicks": 0.0,
+    "impressions": 6.0,
+    "ctr": 0.0,
+    "position": 20.666666666666668
+   },
+   {
+    "keys": [
+     "modell munka"
+    ],
+    "clicks": 0.0,
     "impressions": 5.0,
     "ctr": 0.0,
-    "position": 17.8
+    "position": 38.2
    },
    {
     "keys": [
-     "online modell"
+     "stream modellkedés"
     ],
     "clicks": 0.0,
     "impressions": 4.0,
     "ctr": 0.0,
-    "position": 21.75
-   },
-   {
-    "keys": [
-     "streaming modellkedés"
-    ],
-    "clicks": 0.0,
-    "impressions": 4.0,
-    "ctr": 0.0,
-    "position": 10.5
+    "position": 13.0
    },
    {
     "keys": [
@@ -449,12 +404,21 @@
    },
    {
     "keys": [
-     "online modellkedés"
+     "webcam modell"
+    ],
+    "clicks": 0.0,
+    "impressions": 3.0,
+    "ctr": 0.0,
+    "position": 6.666666666666667
+   },
+   {
+    "keys": [
+     "streaming modellkedés"
     ],
     "clicks": 0.0,
     "impressions": 2.0,
     "ctr": 0.0,
-    "position": 25.5
+    "position": 10.5
    },
    {
     "keys": [
@@ -476,6 +440,15 @@
    },
    {
     "keys": [
+     "webcam munka"
+    ],
+    "clicks": 0.0,
+    "impressions": 1.0,
+    "ctr": 0.0,
+    "position": 26.0
+   },
+   {
+    "keys": [
      "webkamerás munka"
     ],
     "clicks": 0.0,
@@ -490,18 +463,18 @@
      "https://bloommodels.hu/"
     ],
     "clicks": 7.0,
-    "impressions": 56.0,
-    "ctr": 0.125,
-    "position": 17.267857142857142
+    "impressions": 44.0,
+    "ctr": 0.1590909090909091,
+    "position": 17.363636363636363
    },
    {
     "keys": [
      "https://bloommodels.hu/webkameras-modell-munka/"
     ],
-    "clicks": 6.0,
-    "impressions": 91.0,
-    "ctr": 0.06593406593406594,
-    "position": 11.604395604395604
+    "clicks": 5.0,
+    "impressions": 82.0,
+    "ctr": 0.06097560975609756,
+    "position": 11.475609756097562
    }
   ],
   "countries": [
@@ -509,10 +482,10 @@
     "keys": [
      "hun"
     ],
-    "clicks": 12.0,
-    "impressions": 139.0,
-    "ctr": 0.08633093525179857,
-    "position": 13.359712230215827
+    "clicks": 11.0,
+    "impressions": 120.0,
+    "ctr": 0.09166666666666666,
+    "position": 13.683333333333334
    },
    {
     "keys": [
@@ -522,43 +495,24 @@
     "impressions": 1.0,
     "ctr": 1.0,
     "position": 1.0
-   },
-   {
-    "keys": [
-     "che"
-    ],
-    "clicks": 0.0,
-    "impressions": 1.0,
-    "ctr": 0.0,
-    "position": 50.0
-   },
-   {
-    "keys": [
-     "srb"
-    ],
-    "clicks": 0.0,
-    "impressions": 1.0,
-    "ctr": 0.0,
-    "position": 8.0
    }
   ],
-  "striking_distance": [
-   {
-    "keys": [
-     "online modell munka"
-    ],
-    "clicks": 0.0,
-    "impressions": 10.0,
-    "ctr": 0.0,
-    "position": 14.6
-   }
-  ],
+  "striking_distance": [],
   "low_ctr": [],
   "new_queries": [
    "plus size modell munka",
+   "bloom models",
+   "webcam munka",
    "webkamerás munka"
   ]
  },
- "profile": {},
+ "profile": {
+  "biography": "🌸 Online modellügynökség · Budapest\n⏰ Rugalmas beosztás · 💸\n🔒 Diszkrét · nem kell tapasztalat\n🇭🇺 🇬🇧 HU/EN · Jelentkezz 👇 · 18+",
+  "followers_count": 7,
+  "media_count": 26,
+  "name": "Bloom Models Agency",
+  "username": "bloommodelsagency",
+  "website": "https://bloommodels.hu"
+ },
  "skipped": []
 }
