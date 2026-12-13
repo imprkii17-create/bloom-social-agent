@@ -1,5 +1,5 @@
 id: 2026-12-13-studio-or-home
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Világos hátterű grafika a Bloom virágmotívummal. A felirat: Stú
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (studio).
 result:
+  instagram:
+    media_id: '18140652850643694'
+    permalink: https://www.instagram.com/p/Dg4aZqljDyh/
+    published_at: '2026-12-13T08:07:26+00:00'
   attempts: 0
-  ig_pending_container: '18130610542907050'
-  ig_pending_fingerprint: 66313000166f90e5
-  ig_attempt_started_at: '2026-12-13T08:07:26+00:00'
