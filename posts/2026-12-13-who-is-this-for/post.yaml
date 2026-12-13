@@ -1,5 +1,5 @@
 id: 2026-12-13-who-is-this-for
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Fehér hátterű grafika négy ponttal arról, kinek szól az online 
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (people).
 result:
+  instagram:
+    media_id: '18041801204893233'
+    permalink: https://www.instagram.com/p/Dg41z3dD7RS/
+    published_at: '2026-12-13T12:06:54+00:00'
   attempts: 0
-  ig_pending_container: '18130636747907050'
-  ig_pending_fingerprint: 4812a6633ef1011b
-  ig_attempt_started_at: '2026-12-13T12:06:54+00:00'
