@@ -1,5 +1,5 @@
 id: 2026-12-14-friendly-team-no-pressure
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Világos hátterű Bloom Models grafika a következő szöveggel: Bar
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (people).
 result:
+  instagram:
+    media_id: '18124600718597702'
+    permalink: https://www.instagram.com/p/Dg6_K31AKXW/
+    published_at: '2026-12-14T08:07:12+00:00'
   attempts: 0
-  ig_pending_container: '18130801486907050'
-  ig_pending_fingerprint: 0f08c1d8b807e630
-  ig_attempt_started_at: '2026-12-14T08:07:12+00:00'
