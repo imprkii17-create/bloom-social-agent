@@ -264,7 +264,7 @@
   .btn-ghost:hover { border-color: var(--rose); transform: translateY(-2px); }
   .btn-ghost:active { transform: translateY(-2px) scale(0.96); }
 
-  /* ---------- hero: full-screen, photo/video background ---------- */
+  /* ---------- hero: full-screen video (or photos), title centred at the bottom ---------- */
   /* The navigation sits on top of the hero, in white. */
   nav.nav-over {
     position: absolute;
@@ -272,46 +272,43 @@
     left: clamp(16px, 5vw, 64px);
     right: clamp(16px, 5vw, 64px);
   }
-  nav.nav-over .brand { color: #fff; }
-  nav.nav-over .links a { color: rgba(255, 255, 255, 0.86); }
+  nav.nav-over .brand { color: #fff; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35); }
+  nav.nav-over .links a { color: rgba(255, 255, 255, 0.9); text-shadow: 0 1px 10px rgba(0, 0, 0, 0.4); }
   nav.nav-over .links a:hover { color: #fff; }
   nav.nav-over .links a::after { background: #fff; }
-  nav.nav-over .nav-toggle { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.3); color: #fff; }
-  nav.nav-over .lang-toggle { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.26); }
-  nav.nav-over .lang-btn { color: rgba(255, 255, 255, 0.82); }
+  nav.nav-over .nav-toggle { background: rgba(0, 0, 0, 0.18); border-color: rgba(255, 255, 255, 0.4); color: #fff; }
+  nav.nav-over .lang-toggle { background: rgba(0, 0, 0, 0.18); border-color: rgba(255, 255, 255, 0.36); }
+  nav.nav-over .lang-btn { color: rgba(255, 255, 255, 0.86); }
   nav.nav-over .lang-btn.active { background: #fff; color: #4a2a34; }
+  nav.nav-over .nav-right > .btn-primary { background: #fff; color: #4a2a34; box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.5); }
   nav.nav-over .mobile-menu { top: calc(100% + 6px); border-top: 1px solid var(--border); border-radius: 20px; }
 
   .hero {
-    --hero-ink: #fff8f9;
     position: relative;
     isolation: isolate;
     margin-inline: calc(50% - 50vw);
-    min-height: max(640px, 100vh);
-    min-height: max(640px, 100svh);
+    height: 100vh;
+    height: 100svh;
+    min-height: 560px;
+    max-height: 1100px;
     display: grid;
     align-items: end;
     overflow: hidden;
-    background: #1d1217;
-    color: var(--hero-ink);
+    background: #140c10;
+    color: #fff;
+    text-align: center;
   }
 
   .hero-media { position: absolute; inset: 0; z-index: -1; }
 
-  .hero-slides {
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    width: 60%;
-  }
+  .hero-slides { position: absolute; inset: 0; }
   .hero-slides img {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 22%;
+    object-position: center 28%;
     opacity: 0;
     animation: heroFade 21s ease-in-out infinite;
   }
@@ -323,7 +320,7 @@
     0% { opacity: 0; transform: scale(1.02); }
     6% { opacity: 1; }
     30% { opacity: 1; }
-    36%, 100% { opacity: 0; transform: scale(1.12); }
+    36%, 100% { opacity: 0; transform: scale(1.1); }
   }
 
   .hero-video {
@@ -337,78 +334,60 @@
   }
   .hero-video.is-playing { opacity: 1; }
 
+  /* lens-like dark corners, a dark top for the menu and a dark bottom for the title */
   .hero-shade {
     position: absolute;
     inset: 0;
     background:
-      linear-gradient(90deg, #1d1217 0%, #1d1217 34%, rgba(29, 18, 23, 0.72) 48%, rgba(29, 18, 23, 0.12) 72%, rgba(29, 18, 23, 0.05) 100%),
-      linear-gradient(0deg, rgba(29, 18, 23, 0.85) 0%, rgba(29, 18, 23, 0) 38%),
-      linear-gradient(180deg, rgba(29, 18, 23, 0.6) 0%, rgba(29, 18, 23, 0) 22%);
-  }
-  .hero-video.is-playing + .hero-shade {
-    background:
-      linear-gradient(90deg, rgba(29, 18, 23, 0.86) 0%, rgba(29, 18, 23, 0.55) 50%, rgba(29, 18, 23, 0.2) 100%),
-      linear-gradient(0deg, rgba(29, 18, 23, 0.8) 0%, rgba(29, 18, 23, 0) 40%);
+      radial-gradient(ellipse 75% 85% at 50% 42%, rgba(20, 12, 16, 0) 55%, rgba(20, 12, 16, 0.85) 100%),
+      linear-gradient(180deg, rgba(20, 12, 16, 0.5) 0%, rgba(20, 12, 16, 0) 18%),
+      linear-gradient(0deg, rgba(20, 12, 16, 0.92) 0%, rgba(20, 12, 16, 0.55) 26%, rgba(20, 12, 16, 0) 52%);
   }
 
-  .hero-inner {
-    width: min(1180px, 100% - 2 * clamp(16px, 5vw, 64px));
-    margin-inline: auto;
-    padding-block: 132px clamp(72px, 9vh, 112px);
+  /* small "AI-generated" note, shown only while an AI-made video plays (data-ai="true") */
+  .hero-ai-note {
+    position: absolute;
+    right: 16px;
+    bottom: 14px;
+    z-index: 1;
+    display: none;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.45);
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
   }
-  .hero-inner > * { max-width: 620px; }
+  .hero-video.is-playing[data-ai="true"] ~ .hero-ai-note { display: block; }
+
+  .hero-inner {
+    width: min(1100px, 100% - 2 * clamp(16px, 5vw, 64px));
+    margin-inline: auto;
+    padding-block: 120px clamp(40px, 7vh, 72px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
 
   @keyframes heroRise {
     from { opacity: 0; transform: translateY(16px); }
     to { opacity: 1; transform: translateY(0); }
   }
-  .hero .live-badge { animation: heroRise 0.7s ease both; }
-  .hero h1 { animation: heroRise 0.7s ease 0.1s both; }
-  .hero p.lede { animation: heroRise 0.7s ease 0.2s both; }
-  .hero-actions { animation: heroRise 0.7s ease 0.3s both; }
-  .hero-micro { animation: heroRise 0.7s ease 0.35s both; }
-  .hero-stats { animation: heroRise 0.7s ease 0.4s both; }
-
-  .live-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    padding: 8px 16px 8px 12px;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
-    font-size: 0.82rem;
-    font-weight: 600;
-    letter-spacing: 0.01em;
-    color: var(--hero-ink);
-  }
-
-  .dot {
-    width: 9px;
-    height: 9px;
-    border-radius: 50%;
-    background: #f08aa5;
-    box-shadow: 0 0 0 0 rgba(240, 138, 165, 0.55);
-    animation: pulse 2.2s ease-out infinite;
-  }
-
-  @keyframes pulse {
-    0% { box-shadow: 0 0 0 0 rgba(240, 138, 165, 0.55); }
-    70% { box-shadow: 0 0 0 9px rgba(240, 138, 165, 0); }
-    100% { box-shadow: 0 0 0 0 rgba(240, 138, 165, 0); }
-  }
+  .hero h1 { animation: heroRise 0.8s ease 0.1s both; }
+  .hero p.lede { animation: heroRise 0.8s ease 0.2s both; }
+  .hero-actions { animation: heroRise 0.8s ease 0.3s both; }
+  .hero-micro { animation: heroRise 0.8s ease 0.35s both; }
 
   .hero h1 {
-    margin-top: 22px;
     color: #fff;
-    font-size: clamp(2.5rem, 5.6vw, 4.4rem);
+    font-size: clamp(2.3rem, 5.4vw, 4.6rem);
     font-weight: 600;
-    line-height: 1.05;
+    line-height: 1.04;
     letter-spacing: -0.015em;
     font-style: normal;
-    text-shadow: 0 2px 24px rgba(0, 0, 0, 0.25);
+    max-width: 18ch;
+    text-shadow: 0 2px 30px rgba(0, 0, 0, 0.45);
   }
 
   .grad {
@@ -418,26 +397,28 @@
     background-clip: text;
     color: transparent;
   }
-  .hero .grad { background-image: linear-gradient(100deg, #f7a9bd, #f2b48f 60%, #ecc98b); }
+  .hero .grad { background-image: linear-gradient(100deg, #f7a9bd, #f2b48f 60%, #ecc98b); text-shadow: none; }
 
   .hero p.lede {
-    margin-top: 20px;
+    margin-top: 16px;
     font-size: 1.08rem;
-    max-width: 50ch;
-    color: rgba(255, 248, 249, 0.86);
+    max-width: 52ch;
+    color: rgba(255, 255, 255, 0.86);
+    text-shadow: 0 1px 14px rgba(0, 0, 0, 0.5);
   }
 
   .hero-actions {
     display: flex;
+    justify-content: center;
     gap: 14px;
-    margin-top: 32px;
+    margin-top: 28px;
     flex-wrap: wrap;
   }
 
   .btn-glass {
     background: rgba(255, 255, 255, 0.1);
     color: #fff;
-    border: 1px solid rgba(255, 255, 255, 0.34);
+    border: 1px solid rgba(255, 255, 255, 0.4);
     -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
     transition: background 0.2s ease, transform 0.2s ease;
@@ -450,18 +431,17 @@
     font-size: 0.86rem;
     font-weight: 600;
     letter-spacing: 0.02em;
-    color: rgba(255, 248, 249, 0.66);
+    color: rgba(255, 255, 255, 0.7);
   }
 
+  /* facts strip right under the hero */
+  .hero-facts { padding-block: clamp(28px, 4vw, 44px) clamp(20px, 3vw, 32px); }
   .hero-stats {
-    display: flex;
-    gap: 32px;
-    margin-top: 40px;
-    padding-top: 24px;
-    border-top: 1px solid rgba(255, 255, 255, 0.16);
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
   }
-
   .stat b {
     display: block;
     font-family: "Fraunces", serif;
@@ -469,61 +449,23 @@
     font-size: 1.45rem;
   }
   .stat .label { color: var(--muted); margin-top: 4px; display: block; }
-  .hero .stat b { color: #fff; }
-  .hero .stat .label { color: rgba(255, 248, 249, 0.66); font-size: 0.9rem; }
-
-  .hero-scroll {
-    position: absolute;
-    left: 50%;
-    bottom: 22px;
-    width: 26px;
-    height: 42px;
-    margin-left: -13px;
-    border: 2px solid rgba(255, 255, 255, 0.5);
-    border-radius: 14px;
-  }
-  .hero-scroll span {
-    position: absolute;
-    left: 50%;
-    top: 8px;
-    width: 4px;
-    height: 8px;
-    margin-left: -2px;
-    border-radius: 2px;
-    background: #fff;
-    animation: scrollCue 1.8s ease-in-out infinite;
-  }
-  @keyframes scrollCue {
-    0% { opacity: 0; transform: translateY(0); }
-    30% { opacity: 1; }
-    100% { opacity: 0; transform: translateY(12px); }
-  }
 
   @media (max-width: 860px) {
-    .hero { min-height: 0; }
-    /* phones: the photo fills the top of the screen and melts into the dark text area below it */
-    .hero-slides {
-      width: 100%; bottom: auto; height: 66vh; height: 66svh;
-      -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 42%, rgba(0, 0, 0, 0.35) 72%, transparent 100%);
-      mask-image: linear-gradient(180deg, #000 0%, #000 42%, rgba(0, 0, 0, 0.35) 72%, transparent 100%);
-    }
-    .hero-slides img { object-position: center 18%; }
+    .hero { max-height: none; }
+    .hero-slides img { object-position: center 20%; }
     .hero-shade {
-      background: linear-gradient(180deg, rgba(29, 18, 23, 0.6) 0, rgba(29, 18, 23, 0) 120px);
+      background:
+        radial-gradient(ellipse 95% 70% at 50% 35%, rgba(20, 12, 16, 0) 50%, rgba(20, 12, 16, 0.7) 100%),
+        linear-gradient(180deg, rgba(20, 12, 16, 0.55) 0%, rgba(20, 12, 16, 0) 16%),
+        linear-gradient(0deg, rgba(20, 12, 16, 0.96) 0%, rgba(20, 12, 16, 0.82) 30%, rgba(20, 12, 16, 0.35) 48%, rgba(20, 12, 16, 0) 60%);
     }
-    .hero-video.is-playing + .hero-shade {
-      background: linear-gradient(180deg, rgba(29, 18, 23, 0.4) 0%, rgba(29, 18, 23, 0.55) 40%, #1d1217 78%);
-    }
-    .hero-inner { padding-top: 44vh; padding-top: 44svh; padding-bottom: 56px; }
-    .hero h1 { margin-top: 18px; }
-    .hero-scroll { display: none; }
+    .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 22px 16px; }
   }
   @media (max-width: 520px) {
-    .hero-inner { padding-top: 42vh; padding-top: 42svh; }
-    .hero p.lede { font-size: 1rem; }
-    .hero-stats { gap: 18px 20px; margin-top: 32px; }
-    .hero-stats .stat { flex: 1 1 40%; }
-    .hero-actions .btn { flex: 1 1 auto; text-align: center; }
+    /* phones: like the reference, only the title and the buttons sit on the video */
+    .hero p.lede { display: none; }
+    .hero-actions { width: 100%; margin-top: 24px; }
+    .hero-actions .btn { flex: 1 1 auto; justify-content: center; text-align: center; }
     /* the hero already has the apply button; on narrow phones the nav keeps only the menu and language */
     .nav-right > .btn-primary { display: none; }
     .brand { white-space: nowrap; }
@@ -1245,22 +1187,22 @@
 </div>
 </nav>
 <header class="hero" id="top">
-<!-- Background: the three photos fade into each other. To add a background video, put the file in
-       site/src/static/videos/ and fill data-src (16:9, for desktop) and data-src-portrait (9:16, for phones),
-       e.g. data-src="/videos/hero.mp4". Keep each file under ~4 MB, silent, a 10–20 s loop.
+<!-- Background video: put the files in site/src/static/videos/ and fill data-src (16:9, for desktop) and
+       data-src-portrait (9:16, for phones), e.g. data-src="/videos/hero.mp4". Silent, 10–20 s loop, under ~4 MB each.
+       Set data-ai="true" when the video is AI-generated: an "AI-generált videó" note then shows in the corner.
        The video loads only on fast connections and never when the visitor asked for reduced motion;
-       until it plays, the photos stay visible. -->
+       until it plays, the three photos below fade into each other. -->
 <div aria-hidden="true" class="hero-media">
 <div class="hero-slides">
-<img alt="" decoding="async" fetchpriority="high" height="2048" sizes="(max-width: 860px) 100vw, 60vw" src="/images/hero-1-1152.webp" srcset="/images/hero-1-480.webp 480w, /images/hero-1-960.webp 960w, /images/hero-1-1152.webp 1152w" width="1152"/>
-<img alt="" decoding="async" height="1920" loading="lazy" sizes="(max-width: 860px) 100vw, 60vw" src="/images/hero-2-1440.webp" srcset="/images/hero-2-480.webp 480w, /images/hero-2-960.webp 960w, /images/hero-2-1440.webp 1440w" width="1440"/>
-<img alt="" decoding="async" height="1920" loading="lazy" sizes="(max-width: 860px) 100vw, 60vw" src="/images/hero-3-1440.webp" srcset="/images/hero-3-480.webp 480w, /images/hero-3-960.webp 960w, /images/hero-3-1440.webp 1440w" width="1440"/>
+<img alt="" decoding="async" fetchpriority="high" height="2048" sizes="100vw" src="/images/hero-1-1152.webp" srcset="/images/hero-1-480.webp 480w, /images/hero-1-960.webp 960w, /images/hero-1-1152.webp 1152w" width="1152"/>
+<img alt="" decoding="async" height="1920" loading="lazy" sizes="100vw" src="/images/hero-2-1440.webp" srcset="/images/hero-2-480.webp 480w, /images/hero-2-960.webp 960w, /images/hero-2-1440.webp 1440w" width="1440"/>
+<img alt="" decoding="async" height="1920" loading="lazy" sizes="100vw" src="/images/hero-3-1440.webp" srcset="/images/hero-3-480.webp 480w, /images/hero-3-960.webp 960w, /images/hero-3-1440.webp 1440w" width="1440"/>
 </div>
-<video class="hero-video" data-src="" data-src-portrait="" loop="" muted="" playsinline="" preload="none"></video>
+<video class="hero-video" data-ai="false" data-src="" data-src-portrait="" loop="" muted="" playsinline="" preload="none"></video>
 <div class="hero-shade"></div>
+<span class="hero-ai-note">AI-generált videó</span>
 </div>
-<div class="wrap hero-inner">
-<span class="live-badge"><span aria-hidden="true" class="dot"></span><span>Most veszünk fel új arcokat — jelentkezz pár perc alatt</span></span>
+<div class="hero-inner">
 <h1>Lépj a <span class="grad">reflektorfénybe</span>, a többit bízd ránk.</h1>
 <p class="lede">A Bloom Models egy online modellügynökség streamelő tehetségek számára. Saját stúdiót, teljes körű betanítást és egy dedikált csapatot adunk melléd a kamera mögött — hogy valódi bevételt építhess a saját beosztásodban, teljes diszkrécióval.</p>
 <div class="hero-actions">
@@ -1268,15 +1210,16 @@
 <a class="btn btn-glass" href="#services">Nézd meg, mit kínálunk</a>
 </div>
 <p class="hero-micro">Rövid űrlap · kb. 2 perc · egy fotó</p>
-<div class="hero-stats">
+</div>
+</header>
+<div class="hero-facts">
+<div class="wrap hero-stats">
 <div class="stat"><b>Rugalmas</b><span class="label">Te osztod be az idődet</span></div>
 <div class="stat"><b>€2k+</b><span class="label">Reális havi kereseti potenciál</span></div>
 <div class="stat"><b>100%</b><span class="label">Mindig teljes diszkréció</span></div>
 <div class="stat"><b>18+</b><span class="label">Csak nagykorúaknak</span></div>
 </div>
 </div>
-<a aria-label="Görgess lejjebb" class="hero-scroll" href="#intro"><span aria-hidden="true"></span></a>
-</header>
 <div class="marquee-section">
 <div class="marquee">
 <div class="marquee-track" id="marqueeTrack">
