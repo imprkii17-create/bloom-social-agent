@@ -1,9 +1,101 @@
 {
- "generated_at": "2026-12-07T20:45+00:00",
+ "generated_at": "2026-12-15T03:35+00:00",
  "days": 7,
- "report": "reports/2026-W50.md",
- "followers": null,
+ "report": "reports/2026-W51.md",
+ "followers": 7,
  "account": {},
- "posts": [],
- "best": null
+ "posts": [
+  {
+   "id": "2026-12-10-exam-season-flexible-income",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DgxZqeLlGta/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-11-your-data-deleted",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DgzXwkPFX8a/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-11-after-you-apply",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DgzsPKyD6yE/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-11-new-year-own-schedule",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg0cTP6DArk/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-12-myth-you-must-be-a-model",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg11k7EDOCh/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-12-checklist-before-you-apply",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg2RDbwDH-f/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-12-what-up-to-80-means",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg3BGUDiSbO/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-13-studio-or-home",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg4aZqljDyh/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-13-who-is-this-for",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg41z3dD7RS/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-13-no-photos-in-dms",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg5mAUfjpqL/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-14-friendly-team-no-pressure",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg6_K31AKXW/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-14-free-training-first-stream",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg7amnwlwqt/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-14-two-minutes-one-photo",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg8Kq9dF0RF/",
+   "metrics": {},
+   "score": 0
+  }
+ ],
+ "best": "2026-12-10-exam-season-flexible-income"
 }
