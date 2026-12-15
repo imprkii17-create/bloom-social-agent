@@ -1,5 +1,5 @@
 id: 2026-12-15-always-see-what-you-earned
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -13,7 +13,8 @@ ai_generated: true
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (earnings).
 result:
+  instagram:
+    media_id: '18655246423025884'
+    permalink: https://www.instagram.com/p/Dg-vdwMjw2a/
+    published_at: '2026-12-15T19:06:55+00:00'
   attempts: 0
-  ig_pending_container: '18131081902907050'
-  ig_pending_fingerprint: 82279568a6b17278
-  ig_attempt_started_at: '2026-12-15T19:06:55+00:00'
