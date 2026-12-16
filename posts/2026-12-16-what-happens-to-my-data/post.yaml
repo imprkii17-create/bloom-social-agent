@@ -1,5 +1,5 @@
 id: 2026-12-16-what-happens-to-my-data
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Sötétlila hátterű grafika, rajta a „Mi lesz az adataimmal?” k
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (how-it-works).
 result:
+  instagram:
+    media_id: '18152001988597368'
+    permalink: https://www.instagram.com/p/DhAkMoODWgV/
+    published_at: '2026-12-16T12:06:57+00:00'
   attempts: 0
-  ig_pending_container: '18131215264907050'
-  ig_pending_fingerprint: 92526bd7832f1720
-  ig_attempt_started_at: '2026-12-16T12:06:57+00:00'
