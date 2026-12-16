@@ -1,5 +1,5 @@
 id: 2026-12-16-reply-within-72-hours
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Grafika a következő szöveggel: Jelentkezz ma, mi válaszolunk, ál
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (apply).
 result:
+  instagram:
+    media_id: '18113377265262535'
+    permalink: https://www.instagram.com/p/DhBUST5j3NI/
+    published_at: '2026-12-16T19:07:08+00:00'
   attempts: 0
-  ig_pending_container: '18131280700907050'
-  ig_pending_fingerprint: 90cb33c794b782e0
-  ig_attempt_started_at: '2026-12-16T19:07:08+00:00'
