@@ -1,5 +1,5 @@
 id: 2026-12-17-studio-or-home
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Grafika négy ponttal: stúdió a Szent István-bazilika közelében,
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (studio).
 result:
+  instagram:
+    media_id: '18399422206300821'
+    permalink: https://www.instagram.com/p/DhDJA7IERL1/
+    published_at: '2026-12-17T12:07:09+00:00'
   attempts: 0
-  ig_pending_container: '18131419033907050'
-  ig_pending_fingerprint: abe888f014540646
-  ig_attempt_started_at: '2026-12-17T12:07:09+00:00'
