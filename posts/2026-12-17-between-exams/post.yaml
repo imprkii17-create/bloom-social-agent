@@ -1,5 +1,5 @@
 id: 2026-12-17-between-exams
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Világos hátterű grafika: Vizsgák közt is belefér, te osztod be 
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (flexibility).
 result:
+  instagram:
+    media_id: '18121486556594055'
+    permalink: https://www.instagram.com/p/DhCtj8ZDQmS/
+    published_at: '2026-12-17T08:07:15+00:00'
   attempts: 0
-  ig_pending_container: '18131393416907050'
-  ig_pending_fingerprint: 0fc470fc2667f21f
-  ig_attempt_started_at: '2026-12-17T08:07:15+00:00'
