@@ -1,5 +1,5 @@
 id: 2026-12-18-start-the-new-year
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Deep plum hátterű grafika arany-terrakotta átmenetes felirattal: A
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (apply).
 result:
+  instagram:
+    media_id: '17964081552015707'
+    permalink: https://www.instagram.com/p/DhGd5EMDaxl/
+    published_at: '2026-12-18T19:07:18+00:00'
   attempts: 0
-  ig_pending_container: '18131710585907050'
-  ig_pending_fingerprint: 4bc84b4a8c78484c
-  ig_attempt_started_at: '2026-12-18T19:07:18+00:00'
