@@ -1,0 +1,12 @@
+id: 2026-12-25-ask-anything
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-25 19:30
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: Világos, meleg hangulatú grafika a Bloom Models feliratával és a „Kérdezz nyugodtan” üzenettel.
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (people).
