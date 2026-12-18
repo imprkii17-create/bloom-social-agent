@@ -1,0 +1,13 @@
+id: 2026-12-21-checked-before-you-start
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-21 13:00
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Négypontos lista a címmel: Mit ellenőrzünk a kezdés előtt? Életkor, személyazonosság, mindez
+  a kezdés előtt, a személyes adataid nálunk maradnak.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (how-it-works).
