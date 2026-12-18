@@ -1,126 +1,859 @@
 {
- "week": "2026-W51",
+ "week": "2026-W52",
  "mode": "claude",
  "plan": {
-  "summary": "There are no free slots next week, so I'm planning no new posts: everything through 16 December is already approved. The bottleneck is still unknown, because Instagram returns no metrics (7 followers, empty 7-day data) and the funnel log stops at week 42 with one application. Google is the only channel with numbers. In the 28 days to 9 December it got 12 clicks from 121 impressions, down from 240 impressions in the previous period, at an average position of 13.6. The best asset is the guide /webkameras-modell-munka/ (82 impressions, 5 clicks, position 11.5). Your tasks this week are restoring the data flow, extending the job posting before 31 December, and requesting indexing of the English homepage.",
+  "summary": "The bottleneck is still undecidable: Instagram returns no metrics (7 followers, empty 7-day data) and funnel.yaml stops at W42 with a single organic application, replied to within 24 hours. Google is the only channel with numbers: 83 impressions and 10 clicks in the last 28 days against 295 and 15 before, at an average position of about 18.8. That window is tiny and noisy, but the English homepage is also still not indexed. Everything approved through 20 December is already queued, so I wrote 7 posts for 21 December (08:30) to 23 December (08:30). They use fresh angles that don't repeat posted ones, with a calm holiday post on the 23rd. I am proposing no website changes or new experiments this week: the FAQ experiment runs to 1 January and the data is too thin to justify a deploy. The urgent jobs are the job posting, which expires on 31 December, and restoring data logging.",
   "bottleneck": "unknown",
-  "bottleneck_reason": "Instagram reach, profile visits and website_clicks are all empty, and funnel.yaml has only week 42 (1 application, no site-visit count). Google shows only reach and interest, so the weakest stage can't be identified. Please log weekly: Instagram reach, profile visits and bio link clicks (read in the app until the API works), site visits, applications by source, reply time, interviews and starts for weeks 43 onward.",
+  "bottleneck_reason": "Instagram reach, profile visits and website_clicks are all empty, there is no site-visit count, and funnel.yaml covers only W42 (1 application, 0 interviews, 0 starts). Google gives only reach and interest signals (83 impressions, 10 clicks, CTR 12%), so no stage can be compared with its target. Log weekly: Instagram reach, profile visits and bio link clicks (read them in the app until the API works), site visits, applications by source, reply time, interviews and starts for W43 onward.",
   "wins": [
-   "Google clicks held at 12 while impressions fell, so CTR is about 9.9%, well above what a new site usually gets.",
-   "The guide /webkameras-modell-munka/ gets 82 impressions and 5 clicks at position 11.5, so the website guides work.",
-   "The brand query \"bloom models\" now appears at position 1 and got a click, a sign that people are searching for us by name.",
-   "\"webcam modell\" sits at position 6.7 and \"streaming modellkedés\" at 10.5, both close to page one.",
-   "Site speed is 99–100 and the AI search score is 100.",
+   "Google CTR is 12% (10 clicks from 83 impressions), and the homepage converts impressions to clicks at 19%.",
+   "The brand query „bloom models” ranks at position 1 and gets 2 clicks from 2 impressions.",
+   "The guide /webkameras-modell-munka/ gets 46 impressions and 2 clicks at position 17.8, so the website guides are generating search visibility.",
    "The first application arrived organically and was answered within 24 hours.",
-   "All posts through 16 December are written and approved, so the grid is covered."
+   "SEO scores are healthy: Instagram 99, AI search 100, Speed 94, Website 88. The Hungarian homepage scores 100 on mobile speed."
   ],
   "problems": [
-   "Instagram API access is still blocked: all 4 posts from the last 7 days show no metrics, so no post can be scored.",
-   "Google impressions fell from 240 to 121 (about -50%). The sample is tiny, but the drop deserves a check.",
-   "https://bloommodels.hu/en/ is \"Discovered – currently not indexed\" and has never been crawled.",
-   "The Google for Jobs listing expires on 31 December, in 19 days.",
-   "The funnel log has nothing after week 42, so I can't judge the paid or referral tests and can't see Instagram's contribution.",
-   "The account has 7 followers and no Reels yet. The pilot (started 10 December) has no Reel to measure.",
-   "The post 2026-12-14-free-training-first-stream has no search keyword in the first 125 characters of its caption."
+   "There are no Instagram numbers at all (API blocked), so we cannot tell which posts work. We have posted around 20 times a week to an account with 7 followers and have no reach data to judge that volume.",
+   "Google impressions fell from 295 to 83 (-72%) and clicks from 15 to 10. Earlier briefs showed different windows (212 and 121), so this is noisy, but it needs watching.",
+   "https://bloommodels.hu/en/ is „Discovered – currently not indexed”, last crawl never.",
+   "The Google for Jobs listing expires on 2026-12-31, 13 days from now, on both HU and EN.",
+   "Mobile LCP on the English homepage is 2.6s, just over the 2.5s target.",
+   "funnel.yaml has only week 42. The referral, Google Ads and Meta Ads experiments are closed as inconclusive because there is no record of whether they ran or what they cost.",
+   "No Reels have been published yet, so the Reel pilot (ends 31 December) has no data."
   ],
   "decisions_for_you": [
-   "Reconnect the Instagram token or app permissions in Meta so reach, profile visits and website_clicks can be read.",
-   "Extend job_posting.valid_through in site/src/site.yaml beyond 2026-12-31 if you are still hiring.",
+   "Extend job_posting.valid_through in site/src/site.yaml beyond 2026-12-31 if you are still hiring. The listing disappears from Google for Jobs after that date.",
+   "Reconnect the Instagram token or app permissions in Meta so reach, profile visits and website_clicks can be read. Until then, note them manually from the app every Monday.",
    "In Search Console, use URL inspection and request indexing for https://bloommodels.hu/en/.",
-   "Fill in funnel.yaml for weeks 43–50: applications by source, replies, interviews, starts and spend. If real numbers are unavailable, write 0 and say so.",
-   "Tell me whether the Google Ads, Meta Ads and referral tests really ran, what they cost and whether Meta approved the ad. Check Meta's current policy before any paid test.",
-   "Decide the referral bonus terms (then add them to facts.yaml) or confirm you don't want a referral programme yet.",
-   "Decide whether you can film the first Reel this week: the studio desk and lights need no one on camera, and a team member only appears if they agree.",
-   "Before it goes out on 14 December 13:00, edit the first line of the free-training post caption to include a keyword, e.g. \"Online modell munka: ingyenes betanítás, nem kell tapasztalat.\"",
-   "Approve this week's website pull request (FAQ entry 8 in HU and EN). If last week's pull request with the same FAQ is still open, merge only one of them."
+   "Fill in funnel.yaml for weeks 43–51: applications by source, replies, interviews, starts and spend. If you don't have real numbers, write 0 and say so.",
+   "Tell me whether the Google Ads and Meta Ads tests really ran, what they cost, and whether Meta approved the ad. Check Meta's current policy before any new paid test.",
+   "Decide the referral bonus terms (then I add them to facts.yaml) or confirm you don't want a referral programme yet.",
+   "Decide whether you can film a Reel before 31 December. The studio desk and lights need nobody on camera, and a team member appears only if they agree.",
+   "Decide whether to keep 3 posts a day while Instagram metrics are blind. I would keep it until the data is back, then judge reach per post.",
+   "Approve the weekly pull request with these 7 posts."
   ],
-  "posts": [],
+  "posts": [
+   {
+    "slug": "shortest-day-own-schedule",
+    "pillar": "flexibility",
+    "template": "light",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Online modell munka · Rugalmasság",
+     "headline": "Rövid nap, saját beosztás",
+     "accent": "reggel, délután, este vagy éjjel.",
+     "body": "Heti kb. 20 óra, 5 órás blokkokban. A beosztást veled együtt tervezzük.",
+     "items": [],
+     "footnote": ""
+    },
+    "en": {
+     "eyebrow": "Online modeling · Flexibility",
+     "headline": "Shortest day, your own schedule",
+     "accent": "morning, afternoon, evening or night.",
+     "body": "About 20 hours a week in 5-hour blocks. We plan your schedule with you.",
+     "items": [],
+     "footnote": ""
+    },
+    "caption_hu": "Online modell munka rugalmas beosztással: ma az év legrövidebb napja, de nálad dől el, mikor dolgozol. ☀️\n\nReggeli, délutáni, esti vagy éjszakai műszak — a beosztást veled együtt tervezzük. Átlagosan heti kb. 20 óra, 5 órás blokkokban.\n\nJelentkezés 2 perc: link a bióban · 18+",
+    "caption_en": "Online modeling with a flexible schedule: today is the shortest day of the year, but you decide when you work.\n\nMorning, afternoon, evening or night shifts, planned together with you. About 20 hours a week, in 5-hour blocks.\n\nApply in 2 minutes: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#rugalmasmunka",
+     "#budapestmunka",
+     "#onlinemodeling"
+    ],
+    "alt_text": "Világos hátterű grafika a felirattal: Rövid nap, saját beosztás — reggel, délután, este vagy éjjel. Heti kb. 20 óra, 5 órás blokkokban.",
+    "why": "Flexibility pillar as a short, light morning post, tied to the shortest day of the year; the schedule-blocks angle stays within facts.yaml."
+   },
+   {
+    "slug": "checked-before-you-start",
+    "pillar": "how-it-works",
+    "template": "list",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Hogyan működik · Átláthatóan",
+     "headline": "Mit ellenőrzünk a kezdés előtt?",
+     "accent": "",
+     "body": "",
+     "items": [
+      "Az életkorodat — csak 18 év felett",
+      "A személyazonosságodat",
+      "Mindez a kezdés előtt, nem utána",
+      "A személyes adataid nálunk maradnak"
+     ],
+     "footnote": ""
+    },
+    "en": {
+     "eyebrow": "How it works · Transparently",
+     "headline": "What we check before you start",
+     "accent": "",
+     "body": "",
+     "items": [
+      "Your age — 18 or older only",
+      "Your identity",
+      "All of it before you start",
+      "Your personal details stay private"
+     ],
+     "footnote": ""
+    },
+    "caption_hu": "Streamelő modell munka, őszintén: a kezdés előtt ellenőrizzük az életkorodat és a személyazonosságodat. 🔒\n\nEz a mi védelmünk is, a tiéd is: csak 18 év felett dolgozhatsz nálunk, a személyes adataid pedig nálunk maradnak. Előtte mindent megkérdezhetsz, nincs nyomás.\n\nJelentkezés 2 perc: link a bióban · 18+",
+    "caption_en": "Streaming model work, honestly: before you start, we verify your age and identity.\n\nIt protects you as much as us: 18 or older only, and your personal details stay private. Ask us anything first, no pressure.\n\nApply in 2 minutes: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#modellmunka",
+     "#budapestmunka",
+     "#onlinemodeling",
+     "#budapest"
+    ],
+    "alt_text": "Négypontos lista a címmel: Mit ellenőrzünk a kezdés előtt? Életkor, személyazonosság, mindez a kezdés előtt, a személyes adataid nálunk maradnak.",
+    "why": "Answers the 'is this a scam?' fear with transparency in the afternoon how-it-works slot; uses only facts on age, verification and privacy."
+   },
+   {
+    "slug": "realistic-goal-honestly",
+    "pillar": "earnings",
+    "template": "photo",
+    "photo": "ai-bloom-sofa.jpg",
+    "hu": {
+     "eyebrow": "Kereset — őszintén",
+     "headline": "Havi 2000 € felett",
+     "accent": "reális cél.",
+     "body": "A bevételed akár 80%-a a tiéd. Havi kifizetés, és mindig látod, mennyit kerestél.",
+     "items": [],
+     "footnote": "*A kereset változó, nem garantált. AI-generált kép."
+    },
+    "en": {
+     "eyebrow": "Earnings — honestly",
+     "headline": "€2,000+ a month",
+     "accent": "is a realistic goal.",
+     "body": "You keep up to 80% of what you bring in. Monthly payouts, and you always see what you earned.",
+     "items": [],
+     "footnote": "*Earnings vary and aren't guaranteed. AI-generated image."
+    },
+    "caption_hu": "Online modell munka, őszintén a keresetről: havi 2000 € felett reális cél, és a bevételed akár 80%-a a tiéd. 💸\n\nHavonta fizetünk, és mindig pontosan látod, mennyit kerestél. A kereset változó, nem garantált — az átláthatóság viszont igen. Ha az új évben új kezdetet terveznél, most is jelentkezhetsz.\n\nJelentkezés 2 perc: link a bióban · 18+\n(A képen AI-generált karakter látható.)",
+    "caption_en": "Online modeling, honestly about earnings: €2,000+ a month is a realistic goal, and you keep up to 80% of what you bring in.\n\nMonthly payouts, and you always see exactly what you earned. Earnings vary and aren't guaranteed, but the transparency is. Thinking about a fresh start in the new year? You can apply now.\n\nApply in 2 minutes: link in bio · 18+\n(The image shows an AI-generated character.)",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#rugalmasmunka",
+     "#budapestmunka",
+     "#onlinemodeling"
+    ],
+    "alt_text": "Mosolygó, fekete blézeres, AI-generált karakter krémszínű kanapén; a képen a felirat: Havi 2000 € felett reális cél.",
+    "why": "Honest-earnings pillar as the Monday evening apply post, shortly before January, a strong recruitment month; the disclaimer is in the footnote and the AI image is disclosed."
+   },
+   {
+    "slug": "studio-desk",
+    "pillar": "studio",
+    "template": "photo",
+    "photo": "studio.jpg",
+    "hu": {
+     "eyebrow": "A stúdió · Budapest V. kerület",
+     "headline": "Ez vár a stúdióban",
+     "accent": "profi fény, jó csapat.",
+     "body": "Kamera, meleg fények, a Szent István-bazilika közelében. Vagy dolgozz otthonról.",
+     "items": [],
+     "footnote": ""
+    },
+    "en": {
+     "eyebrow": "The studio · Budapest 5th district",
+     "headline": "This is your desk",
+     "accent": "pro lighting, a good team.",
+     "body": "Camera, warm lights, near St. Stephen's Basilica. Or work from home.",
+     "items": [],
+     "footnote": ""
+    },
+    "caption_hu": "Online modell munka Budapesten, stúdióban: így néz ki a munkaasztal. 💡\n\nProfi kamera, meleg fények, a Szent István-bazilika közelében, Budapest V. kerületében. Ha jobban szeretnél otthonról dolgozni, segítünk kialakítani az otthoni stúdiódat.\n\nJelentkezés 2 perc: link a bióban · 18+",
+    "caption_en": "Online modeling in a Budapest studio: this is what the desk looks like.\n\nA professional camera and warm lights, near St. Stephen's Basilica in Budapest's 5th district. Prefer home? We help you set up a home studio.\n\nApply in 2 minutes: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#modellmunka",
+     "#budapestmunka",
+     "#budapest",
+     "#onlinemodeling"
+    ],
+    "alt_text": "Streamelő asztal laptoppal, professzionális kamerával és meleg stúdiófényekkel.",
+    "why": "Shows the real studio (a trust signal, no people needed) as a short morning photo post; the desk angle differs from the 19 December studio-light post."
+   },
+   {
+    "slug": "training-from-first-stream",
+    "pillar": "support-training",
+    "template": "statement",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Betanítás · Online modell munka",
+     "headline": "Az első streamtől betanítunk.",
+     "accent": "Nem kell tapasztalat.",
+     "body": "Technika, fények, tempó és visszatérő közönség — ingyen. Az első streamednél a csapat ott van.",
+     "items": [],
+     "footnote": ""
+    },
+    "en": {
+     "eyebrow": "Training · Online modeling",
+     "headline": "We train you from stream one.",
+     "accent": "No experience needed.",
+     "body": "Setup, lighting, pacing and an audience that returns, free of charge. The team is there for your first stream.",
+     "items": [],
+     "footnote": ""
+    },
+    "caption_hu": "Streaming modell munka tapasztalat nélkül? Igen: az első streamtől betanítunk, ingyen.\n\nMegtanítjuk a technikát, a fények használatát, a tempót, és azt is, hogyan építs olyan közönséget, amely visszatér hozzád. Az első streamednél a csapat ott van melletted.\n\nKérdésed van? Írd meg a jelentkezésben: link a bióban · 18+",
+    "caption_en": "Streaming model work with no experience? Yes: free training from your very first stream.\n\nWe teach setup, lighting, pacing and how to build an audience that comes back. The team is right there for your first stream.\n\nQuestions? Ask them in your application: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#modellmunka",
+     "#onlinemodeling"
+    ],
+    "alt_text": "Bordó hátterű grafika a felirattal: Az első streamtől betanítunk. Nem kell tapasztalat.",
+    "why": "Targets the 'I've never done this' fear in the useful afternoon slot, as a plain statement graphic to break up the lists and photos."
+   },
+   {
+    "slug": "afraid-someone-recognises",
+    "pillar": "discretion",
+    "template": "list",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Diszkréció · Online modell munka",
+     "headline": "Attól félsz, hogy felismernek?",
+     "accent": "",
+     "body": "",
+     "items": [
+      "Te döntöd el, mi látható és kinek",
+      "Az adataid nálunk maradnak",
+      "Segítünk eltávolíttatni a tartalmat (DMCA)"
+     ],
+     "footnote": ""
+    },
+    "en": {
+     "eyebrow": "Discretion · Online modeling",
+     "headline": "Worried someone will recognise you?",
+     "accent": "",
+     "body": "",
+     "items": [
+      "You decide what is visible and to whom",
+      "Your personal details stay private",
+      "We help with takedown requests (DMCA)"
+     ],
+     "footnote": ""
+    },
+    "caption_hu": "Ha attól félsz, hogy valaki felismer — az online modell munka diszkréten is működik. 🔒\n\nTe döntöd el, mi látható és kinek. A személyes adataid nálunk maradnak, és ha a tartalmad olyan helyen bukkan fel, ahol nem kellene, segítünk eltávolíttatni (DMCA).\n\nJelentkezés 2 perc, egy fotóval: link a bióban · 18+",
+    "caption_en": "Worried someone you know will recognise you? Online modeling can be discreet.\n\nYou decide what is visible and to whom. Your personal details stay private, and if your content shows up where it shouldn't, we help you file a takedown request (DMCA).\n\nApply in 2 minutes with one photo: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#modellmunka",
+     "#budapestmunka",
+     "#onlinemodeling"
+    ],
+    "alt_text": "Hárompontos lista a címmel: Attól félsz, hogy felismernek? Te döntöd el, mi látható, az adataid nálunk maradnak, segítünk eltávolíttatni a tartalmat.",
+    "why": "Addresses the 'someone I know will see me' fear, the second main barrier, in the Tuesday apply slot; uses only the facts on privacy and takedown."
+   },
+   {
+    "slug": "holiday-greeting",
+    "pillar": "people",
+    "template": "light",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Bloom Models · Budapest",
+     "headline": "Békés ünnepeket!",
+     "accent": "Pihenj, töltődj fel.",
+     "body": "A Bloom csapata is ünnepel. Ha az új évben új kezdetre vágysz, kérdezz bátran.",
+     "items": [],
+     "footnote": ""
+    },
+    "en": {
+     "eyebrow": "Bloom Models · Budapest",
+     "headline": "Happy holidays!",
+     "accent": "Rest and recharge.",
+     "body": "The Bloom team is celebrating too. If you want a fresh start in the new year, just ask.",
+     "items": [],
+     "footnote": ""
+    },
+    "caption_hu": "Új év, új kezdet: online modell munka az ünnepek után is. Békés, nyugodt ünnepeket kívánunk! 🌸\n\nHa januárban változtatnál, a jelentkezés két perc, és mindent megkérdezhetsz. Általában 72 órán belül válaszolunk.\n\nJelentkezés: link a bióban · 18+",
+    "caption_en": "New year, new start: online modeling after the holidays too. We wish you a calm, peaceful holiday!\n\nIf you'd like a change in January, applying takes two minutes and you can ask us anything. We usually reply within 72 hours.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#budapestmunka"
+    ],
+    "alt_text": "Világos hátterű üdvözlőgrafika a felirattal: Békés ünnepeket! Pihenj, töltődj fel.",
+    "why": "Holiday-eve rule: keep the post light, and the people pillar plus a soft January hook fits the post-holiday recruitment season."
+   },
+   {
+    "slug": "not-from-budapest",
+    "pillar": "studio",
+    "template": "list",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Nem budapesti vagy?",
+     "headline": "Nem budapesti vagy?",
+     "accent": "Megoldjuk.",
+     "body": "Két út, egy csapat.",
+     "items": [
+      "Stúdió a V. kerületben, a Bazilika közelében",
+      "Vagy dolgozz otthonról",
+      "Az utazásban és a szállásban segítünk",
+      "Csak 18 év felett"
+     ],
+     "footnote": "18+ · Budapest"
+    },
+    "en": {
+     "eyebrow": "Outside Budapest?",
+     "headline": "Not from Budapest?",
+     "accent": "We've got it covered.",
+     "body": "Two ways to work, one team.",
+     "items": [
+      "Studio in District V, near St. Stephen's",
+      "Or work from home",
+      "We help with travel and accommodation",
+      "18 or older only"
+     ],
+     "footnote": "18+ · Budapest"
+    },
+    "caption_hu": "Nem budapesti vagy? Az online modell munka otthonról is működik, vagy jöhetsz a budapesti stúdióba.\n\nA stúdiónk Budapest V. kerületében van, a Szent István-bazilika közelében. Ha messzebbről érkeznél, az utazásban és a szállásban segítünk. Ha inkább otthon dolgoznál, az is lehet.\n\nJelentkezés: link a bioban · 18+",
+    "caption_en": "Not from Budapest? Online modeling works from home, or you can join us at our studio in District V, near St. Stephen's Basilica. We help with travel and accommodation.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#budapestmunka",
+     "#otthonimunka"
+    ],
+    "alt_text": "Bloom Models grafika: Nem budapesti vagy? Megoldjuk. Dolgozhatsz otthonról, vagy jöhetsz a budapesti stúdióba a Bazilika közelében.",
+    "why": "Acts on the playbook fear \"I'm not from Budapest\" and the studio/home-studio pillar, which this week's posts have not covered yet."
+   },
+   {
+    "slug": "apply-two-minutes",
+    "pillar": "how-it-works",
+    "template": "statement",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Jelentkezés",
+     "headline": "Két perc. Egy fotó.",
+     "accent": "Ennyi a jelentkezés.",
+     "body": "Töltsd ki az űrlapot a bioban lévő linken. Általában 72 órán belül válaszolunk.",
+     "items": [],
+     "footnote": "Csak 18 év felett."
+    },
+    "en": {
+     "eyebrow": "Apply",
+     "headline": "Two minutes. One photo.",
+     "accent": "That's the application.",
+     "body": "Fill in the form via the link in our bio. We usually reply within 72 hours.",
+     "items": [],
+     "footnote": "18 or older only."
+    },
+    "caption_hu": "Online modell munka jelentkezés: két perc és egy fotó, ennyi az egész.\n\nAz űrlapot a bioban lévő linken éred el. A fotót és az adataidat csak az űrlapban kérjük, DM-ben soha. Általában 72 órán belül válaszolunk.\n\nJelentkezés: link a bioban · 18+",
+    "caption_en": "Applying takes two minutes and one photo. The form is in our bio, and we never ask for details in DMs. We usually reply within 72 hours.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#modellmunka",
+     "#budapestmunka"
+    ],
+    "alt_text": "Bloom Models grafika: Két perc. Egy fotó. Ennyi a jelentkezés. Az űrlap a bioban lévő linken érhető el, csak 18 év felett.",
+    "why": "Main evening call to apply, lowering the barrier at the application stage with the two-minute, one-photo and 72-hour reply facts."
+   },
+   {
+    "slug": "no-rush-christmas-eve",
+    "pillar": "people",
+    "template": "light",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Szenteste",
+     "headline": "Nincs sietség.",
+     "accent": "Pihenj nyugodtan.",
+     "body": "Nálunk nincs nyomás: a jelentkezés ráér az ünnepek után is.",
+     "items": [],
+     "footnote": "18+"
+    },
+    "en": {
+     "eyebrow": "Christmas Eve",
+     "headline": "No rush.",
+     "accent": "Take it easy.",
+     "body": "No pressure here: applying can wait until after the holidays.",
+     "items": [],
+     "footnote": "18+"
+    },
+    "caption_hu": "Online modell munka, nyomás nélkül: a jelentkezés ráér az ünnepek után is.\n\nMa legyen a családé és a pihenésé. A link a bioban marad, amikor készen állsz. Nálunk te döntesz arról, mit mutatsz meg és mikor.\n\nJelentkezés: link a bioban · 18+",
+    "caption_en": "No pressure: applying can wait until after the holidays. The link stays in our bio for when you're ready, and what you show and when is always your call.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#rugalmasmunka"
+    ],
+    "alt_text": "Bloom Models grafika: Nincs sietség. Pihenj nyugodtan. Nálunk nincs nyomás, a jelentkezés ráér az ünnepek után is.",
+    "why": "Playbook calendar rule: Christmas Eve gets a light post, and the no-pressure message answers the fear of being pushed."
+   },
+   {
+    "slug": "what-happens-to-your-data",
+    "pillar": "discretion",
+    "template": "list",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Adatvédelem",
+     "headline": "Mi lesz az adataiddal?",
+     "accent": "Őszintén.",
+     "body": "Az űrlap azért van, hogy ne DM-ben kelljen személyes adatot küldened.",
+     "items": [
+      "Fotót és adatokat csak az űrlapban kérünk",
+      "DM-ben nem kérünk semmit",
+      "Törlés 12 hónapon belül, ha nem sikerül",
+      "Te döntöd el, mit mutatsz meg"
+     ],
+     "footnote": "18+ · Budapest"
+    },
+    "en": {
+     "eyebrow": "Privacy",
+     "headline": "What happens to your data?",
+     "accent": "Honestly.",
+     "body": "The form exists so you never have to send personal details in DMs.",
+     "items": [
+      "Photo and details only in the form",
+      "We never ask for anything in DMs",
+      "Deleted within 12 months if unsuccessful",
+      "You decide what's visible"
+     ],
+     "footnote": "18+ · Budapest"
+    },
+    "caption_hu": "Online modell munka, adatvédelem: mi történik a jelentkezéseddel?\n\nA fotót és az adataidat csak az űrlapban kérjük, DM-ben soha. A sikertelen jelentkezéseket 12 hónapon belül töröljük. Te döntöd el, mit mutatsz meg és kinek.\n\nJelentkezés: link a bioban · 18+",
+    "caption_en": "Online modeling and privacy: we only ask for your photo and details in the form, never in DMs. Unsuccessful applications are deleted within 12 months, and you decide what's visible.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#modellmunka",
+     "#budapestmunka"
+    ],
+    "alt_text": "Bloom Models grafika: Mi lesz az adataiddal? Fotót és adatokat csak az űrlapban kérünk, a sikertelen jelentkezéseket 12 hónapon belül töröljük.",
+    "why": "Addresses the \"is this a scam / who sees me\" fears through transparency about data handling, using only the data_retention fact and the no-details-in-DMs rule."
+   },
+   {
+    "slug": "monthly-payouts",
+    "pillar": "earnings",
+    "template": "statement",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Kifizetés",
+     "headline": "Havi kifizetés",
+     "accent": "a bevétel akár 80%-a a tiéd",
+     "body": "Havi 2000 € felett reális cél. Átlagosan heti kb. 20 óra, 5 órás blokkokban.",
+     "items": [],
+     "footnote": "A kereset változó, nem garantált."
+    },
+    "en": {
+     "eyebrow": "Payouts",
+     "headline": "Monthly payouts",
+     "accent": "keep up to 80% of what you bring in",
+     "body": "€2,000+ a month is a realistic goal. About 20 hours a week, in 5-hour blocks.",
+     "items": [],
+     "footnote": "Earnings vary and aren't guaranteed."
+    },
+    "caption_hu": "Streaming modell munka havi kifizetéssel: a bevétel akár 80%-a a tiéd.\n\nHavi 2000 € felett reális cél, átlagosan heti kb. 20 óra mellett, 5 órás blokkokban. A kereset változó, nem garantált, ezért beszélünk róla őszintén.\n\nJelentkezés: link a bioban · 18+",
+    "caption_en": "Streaming model work with monthly payouts: keep up to 80% of what you bring in. €2,000+ a month is a realistic goal, but earnings vary and aren't guaranteed.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#modellmunka",
+     "#budapestmunka"
+    ],
+    "alt_text": "Bloom Models grafika: Havi kifizetés, a bevétel akár 80%-a a tiéd. Havi 2000 € felett reális cél. A kereset változó, nem garantált.",
+    "why": "Earnings pillar from a new angle (payout rhythm and revenue share) rather than repeating this week's realistic-goal post, with the mandatory disclaimer."
+   },
+   {
+    "slug": "slow-morning-blocks",
+    "pillar": "flexibility",
+    "template": "light",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Rugalmasság",
+     "headline": "Ráérős reggel?",
+     "accent": "Te választasz blokkot.",
+     "body": "Reggel, délután, este vagy éjjel: heti kb. 20 óra, 5 órás blokkokban.",
+     "items": [],
+     "footnote": "18+"
+    },
+    "en": {
+     "eyebrow": "Flexibility",
+     "headline": "A slow morning?",
+     "accent": "You choose the block.",
+     "body": "Morning, afternoon, evening or night: about 20 hours a week, in 5-hour blocks.",
+     "items": [],
+     "footnote": "18+"
+    },
+    "caption_hu": "Streamelő modell munka, ahol te választod meg a napszakot: reggel, délután, este vagy éjjel.\n\nÁtlagosan heti kb. 20 óra, 5 órás blokkokban. Ahogy neked jó, a tanulás, a család vagy egy másik munka mellett is.\n\nJelentkezés: link a bioban · 18+",
+    "caption_en": "Streaming model work where you pick the time of day: morning, afternoon, evening or night. About 20 hours a week, in 5-hour blocks.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#rugalmasmunka",
+     "#onlinemodell",
+     "#otthonimunka"
+    ],
+    "alt_text": "Bloom Models grafika: Ráérős reggel? Te választasz blokkot. Reggel, délután, este vagy éjjel, heti kb. 20 óra, 5 órás blokkokban.",
+    "why": "A light flexibility post for the Christmas Day morning slot, using the hours fact with a different angle (time-of-day choice) than the shortest-day post."
+   },
+   {
+    "slug": "four-questions-any-agency",
+    "pillar": "how-it-works",
+    "template": "list",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Mielőtt jelentkezel",
+     "headline": "4 kérdés minden ügynökségnek",
+     "accent": "nekünk is.",
+     "body": "Egy komoly ügynökség mindegyikre egyenes választ ad.",
+     "items": [
+      "Ki a cég, és hol a stúdió?",
+      "Mekkora a részesedésed?",
+      "Mikor jön a kifizetés?",
+      "Mi lesz az adataiddal?"
+     ],
+     "footnote": "A kereset változó, nem garantált."
+    },
+    "en": {
+     "eyebrow": "Before you apply",
+     "headline": "4 questions for any agency",
+     "accent": "including us.",
+     "body": "A serious agency answers every one of them straight.",
+     "items": [
+      "Who is the company, and where's the studio?",
+      "What share do you keep?",
+      "When do payouts arrive?",
+      "What happens to your data?"
+     ],
+     "footnote": "Earnings vary and aren't guaranteed."
+    },
+    "caption_hu": "Modellügynökség Budapesten: biztos, hogy nem átverés? 4 kérdés, amit nekünk is feltehetsz.\n\n1. Ki a cég, és hol dolgoztok? Stúdió Budapest V. kerületében, a Szent István-bazilika közelében, vagy otthonról.\n2. Mekkora a részesedés? A bevétel akár 80%-a a tiéd.\n3. Mikor jön a pénz? Havi kifizetés.\n4. Mi lesz az adataiddal? A sikertelen jelentkezéseket 12 hónapon belül töröljük.\n\nA kereset változó, nem garantált.\n\nJelentkezés: link a bioban · 18+",
+    "caption_en": "Is it a scam? Four questions to ask any model agency, us included: who are you and where is the studio, what share do I keep (up to 80%), when are payouts (monthly), and what happens to my data (deleted within 12 months if unsuccessful). Earnings vary and aren't guaranteed.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#modelagency",
+     "#onlinemodell",
+     "#budapestmunka"
+    ],
+    "alt_text": "Bloom Models grafika: 4 kérdés minden ügynökségnek, nekünk is. Ki a cég, mekkora a részesedés, mikor jön a kifizetés, mi lesz az adataiddal.",
+    "why": "Targets the \"is this a scam?\" fear with a save-worthy, shareable checklist built only on facts.yaml, and carries the disclaimer because it touches revenue share."
+   },
+   {
+    "slug": "ask-anything",
+    "pillar": "people",
+    "template": "light",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Bloom Models",
+     "headline": "Kérdezz nyugodtan",
+     "accent": "Nincs rossz kérdés.",
+     "body": "Barátságos csapat válaszol, nyomás nélkül. Ha kész vagy, a jelentkezés két perc.",
+     "items": [],
+     "footnote": "18+"
+    },
+    "en": {
+     "eyebrow": "Bloom Models",
+     "headline": "Ask us anything",
+     "accent": "There's no wrong question.",
+     "body": "A friendly team replies, no pressure. When you're ready, applying takes two minutes.",
+     "items": [],
+     "footnote": "18+"
+    },
+    "caption_hu": "Online modell munka, kérdésekkel: kérdezz nyugodtan, nálunk nincs rossz kérdés. 💬\n\nBarátságos csapat válaszol, nyomás nélkül. Ha később döntesz, az is rendben van.\n\nJelentkezés: link a bioban · 18+\n\n—\n\nOnline modeling jobs in Budapest: ask us anything, there's no wrong question. A friendly team replies, no pressure.\n\nApply: link in bio · 18+",
+    "caption_en": "Online modeling jobs in Budapest: ask us anything, there's no wrong question. A friendly team replies, no pressure.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#budapestmunka"
+    ],
+    "alt_text": "Világos, meleg hangulatú grafika a Bloom Models feliratával és a „Kérdezz nyugodtan” üzenettel.",
+    "why": "Christmas Day is a public holiday, so the playbook calls for a light post, and the people pillar answers the fear of pressure with a fresh angle (questions, not waiting)."
+   },
+   {
+    "slug": "studio-near-basilica",
+    "pillar": "studio",
+    "template": "light",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Stúdió",
+     "headline": "A stúdió a bazilika közelében van",
+     "accent": "Budapest V. kerület",
+     "body": "Profi fény és felszerelés a belvárosban. Ha úgy könnyebb, dolgozhatsz otthonról is.",
+     "items": [],
+     "footnote": "18+"
+    },
+    "en": {
+     "eyebrow": "Studio",
+     "headline": "Our studio is near the Basilica",
+     "accent": "Budapest, 5th district",
+     "body": "Professional light and equipment in the city centre. Prefer home? You can work from there too.",
+     "items": [],
+     "footnote": "18+"
+    },
+    "caption_hu": "Modell munka Budapesten, valódi stúdióval: a V. kerületben, a Szent István-bazilika közelében dolgozunk. 📍\n\nProfi fény és felszerelés, vagy otthoni stúdió, ha úgy kényelmesebb.\n\nJelentkezés: link a bioban · 18+\n\n—\n\nModeling jobs in Budapest with a real studio: we're in the 5th district, near St. Stephen's Basilica. Or work from home.\n\nApply: link in bio · 18+",
+    "caption_en": "Modeling jobs in Budapest with a real studio: we're in the 5th district, near St. Stephen's Basilica. Or work from home.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#modellmunka",
+     "#budapest",
+     "#onlinemodell"
+    ],
+    "alt_text": "Világos grafika „A stúdió a bazilika közelében van” felirattal, Budapest V. kerület megjelöléssel.",
+    "why": "The studio pillar is a trust signal against the scam fear, and the short 08:30 slot suits a light location post that does not repeat the studio-desk hook."
+   },
+   {
+    "slug": "three-myths",
+    "pillar": "support-training",
+    "template": "list",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Tévhitek",
+     "headline": "3 tévhit az online modell munkáról",
+     "accent": "Tévhitek vs. valóság",
+     "body": "Röviden: ingyenes betanítás, te döntöd el a láthatóságot, heti kb. 20 óra, 5 órás blokkokban.",
+     "items": [
+      "Tapasztalat kell? Nem, betanítunk.",
+      "Mindenki látni fog? Te döntesz.",
+      "Fix műszak? Te választod a blokkot."
+     ],
+     "footnote": "18+"
+    },
+    "en": {
+     "eyebrow": "Myths",
+     "headline": "3 myths about online modeling",
+     "accent": "Myth vs. reality",
+     "body": "In short: free training, you decide what's visible, about 20 hours a week in 5-hour blocks.",
+     "items": [
+      "Need experience? No, we train you.",
+      "Everyone will see you? You decide.",
+      "Fixed shifts? You pick your blocks."
+     ],
+     "footnote": "18+"
+    },
+    "caption_hu": "3 dolog, amit tévhitként hallasz az online modell munkáról. 🌸\n\n1. Nem kell tapasztalat: ingyenes betanítás van.\n2. Te döntöd el, mi látszik.\n3. Nincs fix műszak: átlagosan heti kb. 20 óra, 5 órás blokkokban.\n\nJelentkezés: link a bioban · 18+\n\n—\n\n3 myths about online modeling jobs: no experience needed (free training), you decide what's visible, and you pick your own 5-hour blocks.\n\nApply: link in bio · 18+",
+    "caption_en": "3 myths about online modeling jobs: no experience needed (free training), you decide what's visible, and you pick your own 5-hour blocks.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#modellmunka",
+     "#rugalmasmunka"
+    ],
+    "alt_text": "Grafika „3 tévhit az online modell munkáról” címmel és három rövid tévhit-válasz párral.",
+    "why": "The playbook's 'Tévhitek' series and the 'I've never done this' fear: a shareable myth-buster at the useful 13:00 slot, since sends are the strongest algorithm signal."
+   },
+   {
+    "slug": "after-exams-flexible",
+    "pillar": "flexibility",
+    "template": "statement",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Rugalmasság",
+     "headline": "Vizsgák után: rugalmas jövedelem",
+     "accent": "A félév előtt, a te tempódban.",
+     "body": "Átlagosan heti kb. 20 óra, 5 órás blokkokban. Reggel, délután, este vagy éjjel: te választasz.",
+     "items": [],
+     "footnote": "18+"
+    },
+    "en": {
+     "eyebrow": "Flexibility",
+     "headline": "After exams: flexible income",
+     "accent": "Before the new term, at your pace.",
+     "body": "About 20 hours a week in 5-hour blocks. Morning, afternoon, evening or night: you choose.",
+     "items": [],
+     "footnote": "18+"
+    },
+    "caption_hu": "Online modell munka rugalmas beosztással: a vizsgaidőszak után, a következő félév előtt is jól működik. 📅\n\nÁtlagosan heti kb. 20 óra, 5 órás blokkokban, a napszakot te választod.\n\nJelentkezés: link a bioban · 18+\n\n—\n\nOnline modeling jobs with a flexible schedule: a good fit after exams and before the new term. About 20 hours a week in 5-hour blocks.\n\nApply: link in bio · 18+",
+    "caption_en": "Online modeling jobs with a flexible schedule: a good fit after exams and before the new term. About 20 hours a week in 5-hour blocks.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#rugalmasmunka",
+     "#onlinemodell",
+     "#budapestmunka"
+    ],
+    "alt_text": "Grafika „Vizsgák után: rugalmas jövedelem” felirattal, a heti kb. 20 órás, 5 órás blokkos beosztás leírásával.",
+    "why": "The playbook's calendar says flexible income lands well after exams and before the February semester, and this is a new student angle on the flexibility pillar."
+   },
+   {
+    "slug": "no-miracles",
+    "pillar": "earnings",
+    "template": "light",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Őszintén",
+     "headline": "Nem ígérünk csodát.",
+     "accent": "Reális cél: havi 2000 € felett.",
+     "body": "A bevétel akár 80%-a a tiéd, havi kifizetéssel. Hogy mennyit keresel, sok mindentől függ.",
+     "items": [],
+     "footnote": "A kereset változó, nem garantált."
+    },
+    "en": {
+     "eyebrow": "Honestly",
+     "headline": "We don't promise miracles.",
+     "accent": "Realistic goal: €2,000+ a month.",
+     "body": "Keep up to 80% of what you bring in, with monthly payouts. What you earn depends on many things.",
+     "items": [],
+     "footnote": "Earnings vary and aren't guaranteed."
+    },
+    "caption_hu": "Online modell munka, őszintén a keresetről: nem ígérünk csodát. 💬\n\nHavi 2000 € felett reális cél, a bevétel akár 80%-a a tiéd, havi kifizetéssel. A kereset változó, nem garantált.\n\nJelentkezés: link a bioban · 18+\n\n—\n\nOnline modeling jobs, honestly: no miracles. €2,000+ a month is a realistic goal, you keep up to 80%, paid monthly. Earnings vary and aren't guaranteed.\n\nApply: link in bio · 18+",
+    "caption_en": "Online modeling jobs, honestly: no miracles. €2,000+ a month is a realistic goal, you keep up to 80%, paid monthly. Earnings vary and aren't guaranteed.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#modellmunka",
+     "#budapestmunka"
+    ],
+    "alt_text": "Világos grafika „Nem ígérünk csodát” felirattal, a havi 2000 € feletti reális célról és a kereset változó voltáról.",
+    "why": "The 'will I really earn?' fear is answered with the honest-numbers rule, from a different angle than the posts on realistic goals and payouts, and the disclaimer is carried as the footnote."
+   },
+   {
+    "slug": "never-ask-in-dm",
+    "pillar": "discretion",
+    "template": "list",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Diszkréció",
+     "headline": "Mit nem kérünk tőled soha?",
+     "accent": "Az adataid védve vannak.",
+     "body": "Az űrlap azért van, hogy a személyes adataid biztonságban legyenek.",
+     "items": [
+      "A fotót csak az űrlapon kérjük.",
+      "DM-ben nem kérünk személyes adatot.",
+      "Nincs nyomás: te döntesz."
+     ],
+     "footnote": "18+"
+    },
+    "en": {
+     "eyebrow": "Discretion",
+     "headline": "What we never ask you for",
+     "accent": "Your details stay protected.",
+     "body": "The form exists so your personal details stay safe.",
+     "items": [
+      "We ask for a photo only in the form.",
+      "We never ask for details in DMs.",
+      "No pressure: it's your call."
+     ],
+     "footnote": "18+"
+    },
+    "caption_hu": "Online modell munka, biztonságosan: ezt soha nem kérjük DM-ben. 🔒\n\nFotót és személyes adatot csak az űrlapon kérünk, hogy az adataid védve legyenek. A jelentkezés két perc és egy fotó.\n\nJelentkezés: link a bioban · 18+\n\n—\n\nOnline modeling jobs, safely: we never ask for photos or personal details in DMs. Only the application form, so your data stays protected.\n\nApply: link in bio · 18+",
+    "caption_en": "Online modeling jobs, safely: we never ask for photos or personal details in DMs. Only the application form, so your data stays protected.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#modellmunka",
+     "#budapestmunka"
+    ],
+    "alt_text": "Grafika „Mit nem kérünk tőled soha?” címmel és három rövid ponttal az adatvédelemről.",
+    "why": "The playbook says never to ask for photos or details in DMs and that discretion and transparency answer the scam and recognition fears, so this post makes that rule visible."
+   },
+   {
+    "slug": "january-start-steps",
+    "pillar": "how-it-works",
+    "template": "list",
+    "photo": "",
+    "hu": {
+     "eyebrow": "Jelentkezés",
+     "headline": "Januárban kezdenél? Ennyi a menet",
+     "accent": "Négy egyszerű lépés",
+     "body": "Csak 18 év felett. Egy kérdés sem kötelez semmire.",
+     "items": [
+      "1. Űrlap: két perc, egy fotó",
+      "2. Általában 72 órán belül válaszolunk",
+      "3. Megbeszéljük a részleteket, nyomás nélkül",
+      "4. Te döntöd el, belevágsz-e"
+     ],
+     "footnote": "18+"
+    },
+    "en": {
+     "eyebrow": "Apply",
+     "headline": "Starting in January? Here's the flow",
+     "accent": "Four simple steps",
+     "body": "18 or older only. Asking a question doesn't commit you to anything.",
+     "items": [
+      "1. Form: two minutes, one photo",
+      "2. We usually reply within 72 hours",
+      "3. We talk details, no pressure",
+      "4. You decide whether to start"
+     ],
+     "footnote": "18+"
+    },
+    "caption_hu": "Online modell munka jelentkezés januárra: négy lépésben megmutatjuk, hogyan működik. ✨\n\nÚrlap két perc alatt egy fotóval, általában 72 órán belül válaszolunk, aztán megbeszéljük a részleteket. A döntés mindig a tiéd.\n\nJelentkezés: link a bioban · 18+\n\n—\n\nOnline modeling jobs, starting in January: fill in the two-minute form with one photo, we usually reply within 72 hours, then talk details. The decision is always yours.\n\nApply: link in bio · 18+",
+    "caption_en": "Online modeling jobs, starting in January: fill in the two-minute form with one photo, we usually reply within 72 hours, then talk details. The decision is always yours.\n\nApply: link in bio · 18+",
+    "hashtags": [
+     "#bloommodels",
+     "#onlinemodell",
+     "#modellmunka",
+     "#budapestmunka",
+     "#rugalmasmunka"
+    ],
+    "alt_text": "Grafika „Januárban kezdenél? Ennyi a menet” címmel és a jelentkezés négy lépésével.",
+    "why": "The 19:30 slot is the main call to apply, and with the bottleneck unknown, this post demystifies the process and sets a January timing, which the playbook rates as a strong recruitment month."
+   }
+  ],
   "reel_ideas": [
    {
-    "title": "A stúdió asztala — 15 másodperc",
-    "hook": "Itt streamelsz majd. Nézd meg, mi van az asztalon.",
+    "title": "Egy asztal, egy stúdió",
+    "hook": "Ez az az asztal, ahol az első streamed történik.",
     "shots": [
-     "Lassú képmozgás a streaming asztalon: laptop, kamera, meleg fények",
-     "Közeli kép a kamerára és a lámpákra",
-     "Kintről a Szent István-bazilika közelében lévő utca (ha szeretnétek), arc nélkül",
-     "Végén szöveg: Stúdió Budapest V. kerületében · 18+"
+     "Close-up of the laptop screen waking up",
+     "Pan along the professional camera",
+     "The warm studio lights turn on one by one",
+     "Wide shot of the whole desk, no person needed",
+     "End card: Online modell munka · Budapest · 18+"
     ],
-    "caption_idea": "Online modell munka Budapesten: így néz ki a stúdiónk asztala. Jelentkezés: link a bióban · 18+ (EN: this is the desk where you'd stream.)"
+    "caption_idea": "Online modell munka Budapesten: nézd meg, hol dolgozunk. Jelentkezés 2 perc: link a bióban · 18+"
    },
    {
-    "title": "3 tévhit az online modell munkáról",
-    "hook": "3 dolog, amit senki nem mond el az online modell munkáról",
+    "title": "3 kérdés, 3 válasz",
+    "hook": "Kell hozzá tapasztalat? Nem. És ez még csak az első válasz.",
     "shots": [
-     "Szöveges kártya 1: „Modellnek kell lenned hozzá” — tévhit, nem kell tapasztalat",
-     "Szöveges kártya 2: „Mindent mutatnod kell” — te döntöd el, mit és mikor",
-     "Szöveges kártya 3: „Mindenki meglátja” — te döntöd el, mi látható és kinek",
-     "Zárás: Ingyenes betanítás, nincs nyomás · 18+"
+     "Text on screen: Kell tapasztalat? → Nem, az első streamtől betanítunk",
+     "Text on screen: Hány óra? → Heti kb. 20, 5 órás blokkokban",
+     "Text on screen: Hol? → Stúdióban Budapesten vagy otthonról",
+     "End card: Jelentkezés 2 perc, link a bióban · 18+"
     ],
-    "caption_idea": "Tévhitek sorozat: az online modell munka három leggyakoribb félreértése. Jelentkezés: link a bióban · 18+"
-   },
-   {
-    "title": "Mi történik a jelentkezés után?",
-    "hook": "Elküldted a jelentkezést. És akkor mi jön?",
-    "shots": [
-     "Képernyőfelvétel a jelentkezési űrlapról (személyes adat nélkül)",
-     "Szöveg: két perc, egy fotó",
-     "Szöveg: általában 72 órán belül válaszolunk",
-     "Szöveg: rövid beszélgetés, kérdezhetsz bármit"
-    ],
-    "caption_idea": "Demisztifikáló Reel a jelentkezés lépéseiről. Jelentkezés: link a bióban · 18+"
+    "caption_idea": "Streaming modell munka, három gyors válasz a leggyakoribb kérdésekre. A kereset változó, nem garantált."
    }
   ],
   "story_ideas": [
-   "Szavazás: „Mi tart vissza a jelentkezéstől?” — válaszok: Félek, hogy felismernek / Nem tudom, mennyit keresnék / Nincs tapasztalatom / Nem vagyok budapesti.",
-   "GYIK-válasz történet: „Kell hozzá tapasztalat?” — Nem, az első streamtől ingyen betanítunk.",
-   "Háttér: a stúdió asztala és a fények, arc nélkül.",
-   "Saját poszt megosztása: a mai esti jelentkezős poszt, link a bióban emlékeztetővel.",
-   "Kérdezz-felelek doboz a jelentkezésről; minden kérdésre 24 órán belül válaszolunk.",
-   "Visszaszámláló: ünnepek előtt még válaszolunk a jelentkezésekre, általában 72 órán belül.",
-   "Rövid történet a hétvégi stúdió-hangulatról, ha forgatható."
+   "Behind the scenes: 5 seconds of the studio lights switching on, captioned „Jó reggelt a stúdióból”.",
+   "Question sticker: „Mi az, amit a legjobban szeretnél tudni az online modell munkáról?”, with answers collected into a FAQ Story the next day.",
+   "Repost of the discretion list post with the text „Te döntöd el, mi látható.”",
+   "A poll: „Reggeli vagy esti műszak?”, answered on the next story with the point that the schedule is planned together.",
+   "A „link a bióban” reminder with the 2-minute, 1-photo form and the 18+ mark.",
+   "A short holiday greeting on 23 December, with no mention of earnings."
   ],
   "experiments": [],
   "experiment_updates": [],
-  "site_changes": [
-   {
-    "field": "faq.q8",
-    "lang": "hu",
-    "new_value": "Végezhető a webkamerás munka otthonról?",
-    "reason": "The query \"webkamerás munka otthonról\" has 6 impressions at position 20.7 and no clicks; a dedicated FAQ entry targets it directly."
-   },
-   {
-    "field": "faq.a8",
-    "lang": "hu",
-    "new_value": "Igen. Online modellként otthonról is dolgozhatsz: segítünk kialakítani az otthoni stúdiódat, a betanítás pedig az első streamtől ingyenes, tapasztalat nem kell. Ha inkább a stúdiót választod, Budapest V. kerületében, a Szent István-bazilika közelében dolgozhatsz. A kereset változó, nem garantált.",
-    "reason": "Gives a direct 1–3 sentence answer for search and AI assistants, using only facts from facts.yaml."
-   },
-   {
-    "field": "faq.q8",
-    "lang": "en",
-    "new_value": "Can I do online modeling from home?",
-    "reason": "Both languages change together; it covers work-from-home searches."
-   },
-   {
-    "field": "faq.a8",
-    "lang": "en",
-    "new_value": "Yes. You can stream from home, and we help you set up a home studio. Training is free from your first stream and no experience is needed. If you prefer a studio, ours is in Budapest's 5th district, near St. Stephen's Basilica. Earnings vary and aren't guaranteed.",
-    "reason": "English twin of the Hungarian FAQ entry, using only facts from facts.yaml."
-   }
-  ],
+  "site_changes": [],
   "seo_actions": [
-   "Request indexing of https://bloommodels.hu/en/ in Search Console; it has never been crawled.",
-   "Extend the JobPosting valid_through date (site.yaml) before 31 December; this is a site.yaml change, not one of this week's four allowed fields.",
-   "Don't touch FAQ 1 while experiment 20261204-4 runs; re-measure after 1 January.",
-   "Check Search Console's page indexing report for HU pages to see whether the impressions drop (240 to 121) is a site issue or just noise on a tiny base.",
-   "Do not chase \"plus size modell munka\" (3 impressions at position 64): the page is not relevant and the phrase risks discriminatory targeting.",
-   "Keep an eye on \"modell munka\" (position 38) and \"online modell munka\" (position 14.9): the main page title already leads with the keyword; use Search Console's next data before changing it.",
-   "Add the keyword to the first 125 characters of the 14 December free-training caption; the weekly check flagged it.",
-   "Next month, ask an AI assistant the questions applicants ask and record whether Bloom appears."
+   "Request indexing for https://bloommodels.hu/en/ in Search Console (URL inspection); the English homepage has never been crawled.",
+   "Extend job_posting.valid_through in site/src/site.yaml (currently 2026-12-31) before the end of the month so the Google for Jobs listing doesn't lapse.",
+   "No website change this week: FAQ entry 1 is still inside the „modellkedés” experiment (ends 2027-01-01) and the data is only 83 impressions. After 1 January, re-measure and decide whether to add „webkamerás munka otthonról” (8 impressions, position 29.5) to FAQ 5 and link the webcam guide to the home-studio guide.",
+   "Do not create content for the query „plus size modell munka” (3 impressions, position 64): recruitment copy must not make body-type distinctions (Equal Treatment Act).",
+   "English homepage mobile LCP is 2.6s: compress or shrink the hero image next time the site is deployed, bundled with other changes to save a Netlify deploy.",
+   "Add Bloom with consistent name, city and website to Hungarian business directories; third-party mentions help both Google and AI assistants.",
+   "Re-check the Google impressions drop next week; if impressions are still below about 100 per 28 days, review indexing of the guide pages."
   ]
  },
- "posts": [],
+ "posts": [
+  "2026-12-21-shortest-day-own-schedule",
+  "2026-12-21-checked-before-you-start",
+  "2026-12-21-realistic-goal-honestly",
+  "2026-12-22-studio-desk",
+  "2026-12-22-training-from-first-stream",
+  "2026-12-22-afraid-someone-recognises",
+  "2026-12-23-holiday-greeting",
+  "2026-12-23-not-from-budapest",
+  "2026-12-23-apply-two-minutes",
+  "2026-12-24-no-rush-christmas-eve",
+  "2026-12-24-what-happens-to-your-data",
+  "2026-12-24-monthly-payouts",
+  "2026-12-25-slow-morning-blocks",
+  "2026-12-25-four-questions-any-agency",
+  "2026-12-25-ask-anything",
+  "2026-12-26-studio-near-basilica",
+  "2026-12-26-three-myths",
+  "2026-12-26-after-exams-flexible",
+  "2026-12-27-no-miracles",
+  "2026-12-27-never-ask-in-dm",
+  "2026-12-27-january-start-steps"
+ ],
  "dropped": [],
- "posts_pr": "",
- "site_pr": "https://github.com/imprkii17-create/bloom-social-agent/pull/13",
- "spend_usd": 0.1084115
+ "posts_pr": "https://github.com/imprkii17-create/bloom-social-agent/pull/16",
+ "site_pr": "",
+ "spend_usd": 0.5314888
 }
