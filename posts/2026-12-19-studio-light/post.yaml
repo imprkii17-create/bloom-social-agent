@@ -1,5 +1,5 @@
 id: 2026-12-19-studio-light
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Világos hátterű grafika a Bloom Models stúdiójáról: Profi fén
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (studio).
 result:
+  instagram:
+    media_id: '18129317446709608'
+    permalink: https://www.instagram.com/p/DhH3Jzym-P-/
+    published_at: '2026-12-19T08:07:16+00:00'
   attempts: 0
-  ig_pending_container: '18131804593907050'
-  ig_pending_fingerprint: dd71f3e8d7dfa649
-  ig_attempt_started_at: '2026-12-19T08:07:16+00:00'
