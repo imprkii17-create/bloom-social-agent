@@ -10,3 +10,8 @@ caption_file: caption.txt
 alt_text: 'Deep plum hátterű grafika arany felirattal: Még nem vagy biztos benne? Olvasd el a GYIK-et.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (apply).
+result:
+  attempts: 0
+  ig_pending_container: '18131914189907050'
+  ig_pending_fingerprint: 2579b71b1d512435
+  ig_attempt_started_at: '2026-12-19T18:55:24+00:00'
