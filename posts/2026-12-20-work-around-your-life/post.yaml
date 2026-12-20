@@ -10,3 +10,8 @@ caption_file: caption.txt
 alt_text: 'Világos hátterű grafika a felirattal: A munka igazodjon az életedhez, ne fordítva.'
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (flexibility).
+result:
+  attempts: 0
+  ig_pending_container: '18132005956907050'
+  ig_pending_fingerprint: 9ae8accba808b756
+  ig_attempt_started_at: '2026-12-20T08:07:10+00:00'
