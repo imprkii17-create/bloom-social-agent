@@ -1,5 +1,5 @@
 id: 2026-12-20-why-no-fixed-promise
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -12,7 +12,8 @@ alt_text: 'Deep plum hátterű grafika arany felirattal: Miért nem ígérünk f
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (earnings).
 result:
+  instagram:
+    media_id: '17936431557162288'
+    permalink: https://www.instagram.com/p/DhLncItjJJX/
+    published_at: '2026-12-20T19:06:56+00:00'
   attempts: 0
-  ig_pending_container: '18132104965907050'
-  ig_pending_fingerprint: 5da81ec69311ed74
-  ig_attempt_started_at: '2026-12-20T19:06:56+00:00'
