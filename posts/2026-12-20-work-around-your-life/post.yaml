@@ -1,5 +1,5 @@
 id: 2026-12-20-work-around-your-life
-status: approved
+status: published
 type: image
 platforms:
 - instagram
@@ -11,7 +11,8 @@ alt_text: 'Világos hátterű grafika a felirattal: A munka igazodjon az életed
 notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
   by the marketing agent (flexibility).
 result:
+  instagram:
+    media_id: '18239371966326282'
+    permalink: https://www.instagram.com/p/DhKb8BElqOf/
+    published_at: '2026-12-20T08:07:10+00:00'
   attempts: 0
-  ig_pending_container: '18132005956907050'
-  ig_pending_fingerprint: 9ae8accba808b756
-  ig_attempt_started_at: '2026-12-20T08:07:10+00:00'
