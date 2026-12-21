@@ -1,101 +1,143 @@
 {
- "generated_at": "2026-12-15T03:35+00:00",
+ "generated_at": "2026-12-21T16:51+00:00",
  "days": 7,
- "report": "reports/2026-W51.md",
- "followers": 7,
+ "report": "reports/2026-W52.md",
+ "followers": 6,
  "account": {},
  "posts": [
-  {
-   "id": "2026-12-10-exam-season-flexible-income",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/DgxZqeLlGta/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-11-your-data-deleted",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/DgzXwkPFX8a/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-11-after-you-apply",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/DgzsPKyD6yE/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-11-new-year-own-schedule",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/Dg0cTP6DArk/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-12-myth-you-must-be-a-model",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/Dg11k7EDOCh/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-12-checklist-before-you-apply",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/Dg2RDbwDH-f/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-12-what-up-to-80-means",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/Dg3BGUDiSbO/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-13-studio-or-home",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/Dg4aZqljDyh/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-13-who-is-this-for",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/Dg41z3dD7RS/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-13-no-photos-in-dms",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/Dg5mAUfjpqL/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-14-friendly-team-no-pressure",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/Dg6_K31AKXW/",
-   "metrics": {},
-   "score": 0
-  },
-  {
-   "id": "2026-12-14-free-training-first-stream",
-   "type": "image",
-   "permalink": "https://www.instagram.com/p/Dg7amnwlwqt/",
-   "metrics": {},
-   "score": 0
-  },
   {
    "id": "2026-12-14-two-minutes-one-photo",
    "type": "image",
    "permalink": "https://www.instagram.com/p/Dg8Kq9dF0RF/",
    "metrics": {},
    "score": 0
+  },
+  {
+   "id": "2026-12-15-you-decide-visibility",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg9hmhYD8dJ/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-15-not-from-budapest",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg9_Y4Vj2eg/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-15-always-see-what-you-earned",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/Dg-vdwMjw2a/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-16-your-own-schedule-blocks",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhAIuhuDa9Q/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-16-what-happens-to-my-data",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhAkMoODWgV/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-16-reply-within-72-hours",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhBUST5j3NI/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-17-between-exams",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhCtj8ZDQmS/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-17-studio-or-home",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhDJA7IERL1/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-17-takedown-help",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhD5E2ciWds/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-18-what-up-to-80-means",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhFSWctjAve/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-18-four-myths",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhFtzFoDGW9/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-18-start-the-new-year",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhGd5EMDaxl/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-19-studio-light",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhH3Jzym-P-/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-19-first-week-steps",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhISm5_DS01/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-19-questions-before-applying",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhJBU7YibBG/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-20-work-around-your-life",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhKb8BElqOf/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-20-faq-quick-answers",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhK3YZpH_mc/",
+   "metrics": {},
+   "score": 0
+  },
+  {
+   "id": "2026-12-20-why-no-fixed-promise",
+   "type": "image",
+   "permalink": "https://www.instagram.com/p/DhLncItjJJX/",
+   "metrics": {},
+   "score": 0
   }
  ],
- "best": "2026-12-10-exam-season-flexible-income"
+ "best": "2026-12-14-two-minutes-one-photo"
 }
