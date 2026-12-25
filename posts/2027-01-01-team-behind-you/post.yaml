@@ -1,0 +1,14 @@
+id: 2027-01-01-team-behind-you
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2027-01-01 13:00
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Mosolygó fiatal nő színes fejkendőben, napszemüveggel a fején, kacsint a kamerába. A képen
+  a felirat: „Nem egyedül csinálod. Ott vagyunk mögötted.” — Bloom Models, online modell munka Budapesten.'
+ai_generated: true
+notes: 'Hungarian image is published. For the English version, change media to [image-en.jpg]. From library:
+  team-behind-you'

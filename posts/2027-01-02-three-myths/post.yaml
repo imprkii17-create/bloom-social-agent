@@ -1,0 +1,14 @@
+id: 2027-01-02-three-myths
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2027-01-02 13:00
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Bloom Models grafika sötét bordó háttéren, a felirat: „3 tévhit az online modell munkáról”.
+  Lista: Nem kell modellmúlt — betanítunk.; Nem kell mindent megmutatnod — te döntesz.; Nincs kötött munkaidő
+  — te választasz.. Online modell munka Budapesten.'
+notes: 'Hungarian image is published. For the English version, change media to [image-en.jpg]. From library:
+  three-myths'
