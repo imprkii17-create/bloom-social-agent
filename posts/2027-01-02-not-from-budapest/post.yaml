@@ -1,0 +1,13 @@
+id: 2027-01-02-not-from-budapest
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2027-01-02 08:30
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Bloom Models grafika világos rózsaszín háttéren, a felirat: „Nem budapesti vagy? Megoldjuk.”.
+  Online modell munka Budapesten.'
+notes: 'Hungarian image is published. For the English version, change media to [image-en.jpg]. From library:
+  not-from-budapest'
