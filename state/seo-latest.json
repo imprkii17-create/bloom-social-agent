@@ -1,11 +1,11 @@
 {
- "created": "2026-12-18T15:21+01:00",
+ "created": "2026-12-25T16:09+01:00",
  "live": true,
  "scores": {
   "Website": 88,
   "Speed": 94,
   "Google Search": 88,
-  "Instagram": 99,
+  "Instagram": 94,
   "AI search": 100
  },
  "findings": [
@@ -14,7 +14,7 @@
    "severity": "warning",
    "code": "gsc-drop",
    "title": "Google impressions dropped by more than 30%",
-   "detail": "295 → 83",
+   "detail": "297 → 99",
    "fix": "Check indexing below and the latest site changes.",
    "page": ""
   },
@@ -28,10 +28,19 @@
    "page": "https://bloommodels.hu/en/"
   },
   {
+   "area": "Instagram",
+   "severity": "warning",
+   "code": "ig-nothing-approved",
+   "title": "Nothing approved for the next 7 days",
+   "detail": "0 draft(s) waiting",
+   "fix": "Approve drafts (or merge the agent's weekly pull request) so the account stays active.",
+   "page": ""
+  },
+  {
    "area": "Speed",
    "severity": "warning",
    "code": "lcp",
-   "title": "Main content appears after 2.6s on mobile (test run)",
+   "title": "Main content appears after 3.2s on mobile (test run)",
    "detail": "",
    "fix": "Under 2.5s is 'good'. Usually: smaller hero image, fewer render-blocking files.",
    "page": "https://bloommodels.hu/en/"
@@ -40,7 +49,7 @@
    "area": "Website",
    "severity": "warning",
    "code": "job-expiring",
-   "title": "The Google for Jobs listing expires in 13 days",
+   "title": "The Google for Jobs listing expires in 6 days",
    "detail": "validThrough 2026-12-31",
    "fix": "Extend job_posting.valid_through in site/src/site.yaml if still hiring.",
    "page": "https://bloommodels.hu/"
@@ -49,19 +58,10 @@
    "area": "Website",
    "severity": "warning",
    "code": "job-expiring",
-   "title": "The Google for Jobs listing expires in 13 days",
+   "title": "The Google for Jobs listing expires in 6 days",
    "detail": "validThrough 2026-12-31",
    "fix": "Extend job_posting.valid_through in site/src/site.yaml if still hiring.",
    "page": "https://bloommodels.hu/en/"
-  },
-  {
-   "area": "Instagram",
-   "severity": "info",
-   "code": "ig-no-reels",
-   "title": "No Reels planned",
-   "detail": "",
-   "fix": "Reels are what Instagram shows to people who don't follow you yet. Aim for 1–2 a week.",
-   "page": ""
   }
  ],
  "pages": {
@@ -284,12 +284,12 @@
   {
    "url": "https://bloommodels.hu/",
    "strategy": "mobile",
-   "score": 100,
+   "score": 99,
    "lab": {
-    "lcp_ms": 1663.5,
-    "cls": 0.04425784668949534,
+    "lcp_ms": 1959.0,
+    "cls": 0.03417224309995643,
     "tbt_ms": 0.0,
-    "fcp_ms": 984.5
+    "fcp_ms": 952.0
    },
    "field_data": {},
    "opportunities": [],
@@ -300,10 +300,10 @@
    "strategy": "desktop",
    "score": 100,
    "lab": {
-    "lcp_ms": 335.0,
-    "cls": 0.0006468796624348659,
+    "lcp_ms": 691.0,
+    "cls": 0.009346682166954228,
     "tbt_ms": 0.0,
-    "fcp_ms": 335.0
+    "fcp_ms": 291.0
    },
    "field_data": {},
    "opportunities": [],
@@ -312,12 +312,12 @@
   {
    "url": "https://bloommodels.hu/en/",
    "strategy": "mobile",
-   "score": 97,
+   "score": 93,
    "lab": {
-    "lcp_ms": 2578.5,
-    "cls": 0.01079553750269089,
+    "lcp_ms": 3184.0,
+    "cls": 0.01889170633487384,
     "tbt_ms": 0.0,
-    "fcp_ms": 971.0
+    "fcp_ms": 980.0
    },
    "field_data": {},
    "opportunities": [],
@@ -328,10 +328,10 @@
    "strategy": "desktop",
    "score": 100,
    "lab": {
-    "lcp_ms": 625.0,
-    "cls": 0.010856920616371613,
+    "lcp_ms": 494.5,
+    "cls": 0.008870027561118243,
     "tbt_ms": 0.0,
-    "fcp_ms": 311.0
+    "fcp_ms": 284.0
    },
    "field_data": {},
    "opportunities": [],
@@ -339,15 +339,33 @@
   }
  ],
  "search": {
-  "start": "2026-11-18",
-  "end": "2026-12-15",
-  "clicks": 10.0,
-  "impressions": 83.0,
-  "ctr": 0.12048192771084337,
-  "position": 18.819277108433734,
-  "prev_clicks": 15.0,
-  "prev_impressions": 295.0,
+  "start": "2026-11-25",
+  "end": "2026-12-22",
+  "clicks": 6.0,
+  "impressions": 99.0,
+  "ctr": 0.06060606060606061,
+  "position": 19.262626262626263,
+  "prev_clicks": 19.0,
+  "prev_impressions": 297.0,
   "queries": [
+   {
+    "keys": [
+     "webcam modell"
+    ],
+    "clicks": 0.0,
+    "impressions": 8.0,
+    "ctr": 0.0,
+    "position": 25.125
+   },
+   {
+    "keys": [
+     "webcam modellek"
+    ],
+    "clicks": 0.0,
+    "impressions": 8.0,
+    "ctr": 0.0,
+    "position": 14.25
+   },
    {
     "keys": [
      "webkamerás munka otthonról"
@@ -359,12 +377,12 @@
    },
    {
     "keys": [
-     "modell munka"
+     "bloom models"
     ],
-    "clicks": 0.0,
-    "impressions": 5.0,
-    "ctr": 0.0,
-    "position": 38.2
+    "clicks": 2.0,
+    "impressions": 4.0,
+    "ctr": 0.5,
+    "position": 23.75
    },
    {
     "keys": [
@@ -377,21 +395,21 @@
    },
    {
     "keys": [
-     "bloom models"
-    ],
-    "clicks": 2.0,
-    "impressions": 2.0,
-    "ctr": 1.0,
-    "position": 1.0
-   },
-   {
-    "keys": [
-     "webcam modellek"
+     "modell munka"
     ],
     "clicks": 0.0,
     "impressions": 2.0,
     "ctr": 0.0,
-    "position": 19.0
+    "position": 56.0
+   },
+   {
+    "keys": [
+     "online modell"
+    ],
+    "clicks": 0.0,
+    "impressions": 2.0,
+    "ctr": 0.0,
+    "position": 27.5
    },
    {
     "keys": [
@@ -404,48 +422,21 @@
    },
    {
     "keys": [
+     "webkamerás munka"
+    ],
+    "clicks": 0.0,
+    "impressions": 2.0,
+    "ctr": 0.0,
+    "position": 27.0
+   },
+   {
+    "keys": [
      "internetes modell"
     ],
     "clicks": 0.0,
     "impressions": 1.0,
     "ctr": 0.0,
     "position": 23.0
-   },
-   {
-    "keys": [
-     "online modell"
-    ],
-    "clicks": 0.0,
-    "impressions": 1.0,
-    "ctr": 0.0,
-    "position": 27.0
-   },
-   {
-    "keys": [
-     "stream modellkedés"
-    ],
-    "clicks": 0.0,
-    "impressions": 1.0,
-    "ctr": 0.0,
-    "position": 20.0
-   },
-   {
-    "keys": [
-     "streaming modell"
-    ],
-    "clicks": 0.0,
-    "impressions": 1.0,
-    "ctr": 0.0,
-    "position": 48.0
-   },
-   {
-    "keys": [
-     "webkamerás munka"
-    ],
-    "clicks": 0.0,
-    "impressions": 1.0,
-    "ctr": 0.0,
-    "position": 26.0
    }
   ],
   "pages": [
@@ -453,19 +444,19 @@
     "keys": [
      "https://bloommodels.hu/"
     ],
-    "clicks": 8.0,
-    "impressions": 42.0,
-    "ctr": 0.19047619047619047,
-    "position": 18.61904761904762
+    "clicks": 4.0,
+    "impressions": 36.0,
+    "ctr": 0.1111111111111111,
+    "position": 22.444444444444443
    },
    {
     "keys": [
      "https://bloommodels.hu/webkameras-modell-munka/"
     ],
     "clicks": 2.0,
-    "impressions": 46.0,
-    "ctr": 0.043478260869565216,
-    "position": 17.82608695652174
+    "impressions": 69.0,
+    "ctr": 0.028985507246376812,
+    "position": 16.53623188405797
    }
   ],
   "countries": [
@@ -473,19 +464,19 @@
     "keys": [
      "hun"
     ],
-    "clicks": 9.0,
-    "impressions": 80.0,
-    "ctr": 0.1125,
-    "position": 18.5875
+    "clicks": 6.0,
+    "impressions": 95.0,
+    "ctr": 0.06315789473684211,
+    "position": 18.31578947368421
    },
    {
     "keys": [
-     "rou"
+     "isr"
     ],
-    "clicks": 1.0,
+    "clicks": 0.0,
     "impressions": 1.0,
-    "ctr": 1.0,
-    "position": 1.0
+    "ctr": 0.0,
+    "position": 92.0
    },
    {
     "keys": [
@@ -501,7 +492,7 @@
      "usa"
     ],
     "clicks": 0.0,
-    "impressions": 1.0,
+    "impressions": 2.0,
     "ctr": 0.0,
     "position": 1.0
    }
@@ -509,16 +500,16 @@
   "striking_distance": [],
   "low_ctr": [],
   "new_queries": [
-   "plus size modell munka",
-   "bloom models",
    "webcam modellek",
+   "bloom models",
+   "plus size modell munka",
    "webcam munka"
   ]
  },
  "profile": {
   "biography": "🌸 Online modellügynökség · Budapest\n⏰ Rugalmas beosztás · 💸\n🔒 Diszkrét · nem kell tapasztalat\n🇭🇺 🇬🇧 HU/EN · Jelentkezz 👇 · 18+",
-  "followers_count": 7,
-  "media_count": 66,
+  "followers_count": 6,
+  "media_count": 80,
   "name": "Bloom Models Agency",
   "username": "bloommodelsagency",
   "website": "https://bloommodels.hu"
