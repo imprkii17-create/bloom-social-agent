@@ -1,0 +1,14 @@
+id: 2026-12-21-realistic-goal-honestly
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-21 19:30
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Mosolygó, fekete blézeres, AI-generált karakter krémszínű kanapén; a képen a felirat: Havi
+  2000 € felett reális cél.'
+ai_generated: true
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (earnings).

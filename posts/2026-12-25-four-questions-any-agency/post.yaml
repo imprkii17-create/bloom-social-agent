@@ -1,0 +1,13 @@
+id: 2026-12-25-four-questions-any-agency
+status: approved
+type: image
+platforms:
+- instagram
+scheduled_at: 2026-12-25 13:00
+media:
+- image.jpg
+caption_file: caption.txt
+alt_text: 'Bloom Models grafika: 4 kérdés minden ügynökségnek, nekünk is. Ki a cég, mekkora a részesedés,
+  mikor jön a kifizetés, mi lesz az adataiddal.'
+notes: Hungarian image is published. For the English version, change media to [image-en.jpg]. Written
+  by the marketing agent (how-it-works).
