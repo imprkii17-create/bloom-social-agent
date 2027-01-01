@@ -1,22 +1,31 @@
 {
- "created": "2026-12-25T16:09+01:00",
+ "created": "2027-01-01T17:01+01:00",
  "live": true,
  "scores": {
-  "Website": 88,
+  "Website": 50,
   "Speed": 94,
-  "Google Search": 88,
+  "Google Search": 94,
   "Instagram": 94,
   "AI search": 100
  },
  "findings": [
   {
-   "area": "Google Search",
-   "severity": "warning",
-   "code": "gsc-drop",
-   "title": "Google impressions dropped by more than 30%",
-   "detail": "297 → 99",
-   "fix": "Check indexing below and the latest site changes.",
-   "page": ""
+   "area": "Website",
+   "severity": "critical",
+   "code": "job-expired",
+   "title": "The Google for Jobs listing has expired",
+   "detail": "validThrough 2026-12-31",
+   "fix": "Update job_posting.valid_through in site/src/site.yaml, or turn it off.",
+   "page": "https://bloommodels.hu/"
+  },
+  {
+   "area": "Website",
+   "severity": "critical",
+   "code": "job-expired",
+   "title": "The Google for Jobs listing has expired",
+   "detail": "validThrough 2026-12-31",
+   "fix": "Update job_posting.valid_through in site/src/site.yaml, or turn it off.",
+   "page": "https://bloommodels.hu/en/"
   },
   {
    "area": "Google Search",
@@ -43,25 +52,7 @@
    "title": "Main content appears after 3.2s on mobile (test run)",
    "detail": "",
    "fix": "Under 2.5s is 'good'. Usually: smaller hero image, fewer render-blocking files.",
-   "page": "https://bloommodels.hu/en/"
-  },
-  {
-   "area": "Website",
-   "severity": "warning",
-   "code": "job-expiring",
-   "title": "The Google for Jobs listing expires in 6 days",
-   "detail": "validThrough 2026-12-31",
-   "fix": "Extend job_posting.valid_through in site/src/site.yaml if still hiring.",
    "page": "https://bloommodels.hu/"
-  },
-  {
-   "area": "Website",
-   "severity": "warning",
-   "code": "job-expiring",
-   "title": "The Google for Jobs listing expires in 6 days",
-   "detail": "validThrough 2026-12-31",
-   "fix": "Extend job_posting.valid_through in site/src/site.yaml if still hiring.",
-   "page": "https://bloommodels.hu/en/"
   }
  ],
  "pages": {
@@ -284,12 +275,12 @@
   {
    "url": "https://bloommodels.hu/",
    "strategy": "mobile",
-   "score": 99,
+   "score": 94,
    "lab": {
-    "lcp_ms": 1959.0,
-    "cls": 0.03417224309995643,
+    "lcp_ms": 3152.5,
+    "cls": 0.0192160219095053,
     "tbt_ms": 0.0,
-    "fcp_ms": 952.0
+    "fcp_ms": 968.5
    },
    "field_data": {},
    "opportunities": [],
@@ -300,10 +291,10 @@
    "strategy": "desktop",
    "score": 100,
    "lab": {
-    "lcp_ms": 691.0,
-    "cls": 0.009346682166954228,
+    "lcp_ms": 641.0,
+    "cls": 0.011427286243786304,
     "tbt_ms": 0.0,
-    "fcp_ms": 291.0
+    "fcp_ms": 288.0
    },
    "field_data": {},
    "opportunities": [],
@@ -312,12 +303,12 @@
   {
    "url": "https://bloommodels.hu/en/",
    "strategy": "mobile",
-   "score": 93,
+   "score": 100,
    "lab": {
-    "lcp_ms": 3184.0,
-    "cls": 0.01889170633487384,
+    "lcp_ms": 943.0,
+    "cls": 0.002787361000544036,
     "tbt_ms": 0.0,
-    "fcp_ms": 980.0
+    "fcp_ms": 943.0
    },
    "field_data": {},
    "opportunities": [],
@@ -328,10 +319,10 @@
    "strategy": "desktop",
    "score": 100,
    "lab": {
-    "lcp_ms": 494.5,
-    "cls": 0.008870027561118243,
+    "lcp_ms": 370.0,
+    "cls": 0.0001428002231253486,
     "tbt_ms": 0.0,
-    "fcp_ms": 284.0
+    "fcp_ms": 370.0
    },
    "field_data": {},
    "opportunities": [],
@@ -339,41 +330,77 @@
   }
  ],
  "search": {
-  "start": "2026-11-25",
-  "end": "2026-12-22",
-  "clicks": 6.0,
-  "impressions": 99.0,
-  "ctr": 0.06060606060606061,
-  "position": 19.262626262626263,
-  "prev_clicks": 19.0,
-  "prev_impressions": 297.0,
+  "start": "2026-12-02",
+  "end": "2026-12-29",
+  "clicks": 8.0,
+  "impressions": 159.0,
+  "ctr": 0.050314465408805034,
+  "position": 22.59119496855346,
+  "prev_clicks": 13.0,
+  "prev_impressions": 212.0,
   "queries": [
    {
     "keys": [
      "webcam modell"
     ],
-    "clicks": 0.0,
-    "impressions": 8.0,
-    "ctr": 0.0,
-    "position": 25.125
+    "clicks": 1.0,
+    "impressions": 21.0,
+    "ctr": 0.047619047619047616,
+    "position": 23.61904761904762
    },
    {
     "keys": [
      "webcam modellek"
     ],
     "clicks": 0.0,
-    "impressions": 8.0,
+    "impressions": 15.0,
     "ctr": 0.0,
-    "position": 14.25
+    "position": 14.6
+   },
+   {
+    "keys": [
+     "webcam munka"
+    ],
+    "clicks": 0.0,
+    "impressions": 14.0,
+    "ctr": 0.0,
+    "position": 27.0
+   },
+   {
+    "keys": [
+     "online modell"
+    ],
+    "clicks": 0.0,
+    "impressions": 12.0,
+    "ctr": 0.0,
+    "position": 27.5
    },
    {
     "keys": [
      "webkamerás munka otthonról"
     ],
     "clicks": 0.0,
+    "impressions": 10.0,
+    "ctr": 0.0,
+    "position": 27.4
+   },
+   {
+    "keys": [
+     "webkamerás munka"
+    ],
+    "clicks": 0.0,
+    "impressions": 9.0,
+    "ctr": 0.0,
+    "position": 28.11111111111111
+   },
+   {
+    "keys": [
+     "online modell munka"
+    ],
+    "clicks": 0.0,
     "impressions": 8.0,
     "ctr": 0.0,
-    "position": 29.5
+    "position": 29.125
    },
    {
     "keys": [
@@ -395,48 +422,21 @@
    },
    {
     "keys": [
-     "modell munka"
-    ],
-    "clicks": 0.0,
-    "impressions": 2.0,
-    "ctr": 0.0,
-    "position": 56.0
-   },
-   {
-    "keys": [
-     "online modell"
-    ],
-    "clicks": 0.0,
-    "impressions": 2.0,
-    "ctr": 0.0,
-    "position": 27.5
-   },
-   {
-    "keys": [
-     "webcam munka"
-    ],
-    "clicks": 0.0,
-    "impressions": 2.0,
-    "ctr": 0.0,
-    "position": 28.5
-   },
-   {
-    "keys": [
-     "webkamerás munka"
-    ],
-    "clicks": 0.0,
-    "impressions": 2.0,
-    "ctr": 0.0,
-    "position": 27.0
-   },
-   {
-    "keys": [
      "internetes modell"
     ],
     "clicks": 0.0,
     "impressions": 1.0,
     "ctr": 0.0,
     "position": 23.0
+   },
+   {
+    "keys": [
+     "modell munka"
+    ],
+    "clicks": 0.0,
+    "impressions": 1.0,
+    "ctr": 0.0,
+    "position": 83.0
    }
   ],
   "pages": [
@@ -445,18 +445,18 @@
      "https://bloommodels.hu/"
     ],
     "clicks": 4.0,
-    "impressions": 36.0,
-    "ctr": 0.1111111111111111,
-    "position": 22.444444444444443
+    "impressions": 47.0,
+    "ctr": 0.0851063829787234,
+    "position": 29.78723404255319
    },
    {
     "keys": [
      "https://bloommodels.hu/webkameras-modell-munka/"
     ],
-    "clicks": 2.0,
-    "impressions": 69.0,
-    "ctr": 0.028985507246376812,
-    "position": 16.53623188405797
+    "clicks": 4.0,
+    "impressions": 117.0,
+    "ctr": 0.03418803418803419,
+    "position": 19.034188034188034
    }
   ],
   "countries": [
@@ -464,10 +464,10 @@
     "keys": [
      "hun"
     ],
-    "clicks": 6.0,
-    "impressions": 95.0,
-    "ctr": 0.06315789473684211,
-    "position": 18.31578947368421
+    "clicks": 8.0,
+    "impressions": 155.0,
+    "ctr": 0.05161290322580645,
+    "position": 22.096774193548388
    },
    {
     "keys": [
@@ -497,13 +497,23 @@
     "position": 1.0
    }
   ],
-  "striking_distance": [],
+  "striking_distance": [
+   {
+    "keys": [
+     "webcam modellek"
+    ],
+    "clicks": 0.0,
+    "impressions": 15.0,
+    "ctr": 0.0,
+    "position": 14.6
+   }
+  ],
   "low_ctr": [],
   "new_queries": [
    "webcam modellek",
+   "webcam munka",
    "bloom models",
-   "plus size modell munka",
-   "webcam munka"
+   "plus size modell munka"
   ]
  },
  "profile": {
