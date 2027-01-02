@@ -1,0 +1,740 @@
+{
+ "version": 1,
+ "generated_at": "2027-01-02T16:48+01:00",
+ "timezone": "Europe/Budapest",
+ "repo": "imprkii17-create/bloom-social-agent",
+ "dashboard_url": "https://imprkii17-create.github.io/bloom-social-agent/",
+ "features": {
+  "claude": true,
+  "telegram": true,
+  "search_console": true,
+  "pagespeed_key": true,
+  "instagram": true
+ },
+ "site": {
+  "checked": true,
+  "checked_at": "2027-01-02T16:48+01:00",
+  "base_url": "https://bloommodels.hu",
+  "ok": true,
+  "pages": [
+   {
+    "url": "https://bloommodels.hu/",
+    "status": 200,
+    "ms": 633,
+    "ok": true,
+    "note": ""
+   },
+   {
+    "url": "https://bloommodels.hu/en/",
+    "status": 200,
+    "ms": 108,
+    "ok": true,
+    "note": ""
+   }
+  ]
+ },
+ "queue": {
+  "counts": {
+   "published": 54,
+   "draft": 1,
+   "skipped": 3,
+   "missed": 26,
+   "failed": 1
+  },
+  "upcoming": [],
+  "recent": [
+   {
+    "id": "2026-12-20-why-no-fixed-promise",
+    "status": "published",
+    "type": "image",
+    "scheduled_at": "2026-12-20 19:30",
+    "when": "2026-12-20T19:30+01:00",
+    "caption": "Online modell kereset: miért nem ígérünk fix összeget? Mert a kereset változó, és ezt nyíltan mondjuk. Reális cél: havi 2000 € felett. A bevétel akár 80%-a a t…",
+    "image": "https://raw.githubusercontent.com/imprkii17-create/bloom-social-agent/main/posts/2026-12-20-why-no-fixed-promise/image.jpg",
+    "permalink": "https://www.instagram.com/p/DhLncItjJJX/",
+    "published_at": "2026-12-20T19:06:56+00:00",
+    "error": null
+   },
+   {
+    "id": "2026-12-20-faq-quick-answers",
+    "status": "published",
+    "type": "image",
+    "scheduled_at": "2026-12-20 13:00",
+    "when": "2026-12-20T13:00+01:00",
+    "caption": "Online modell munka: a 4 leggyakoribb kérdés, rövid válaszokkal. Heti kb. 20 óra, 5 órás blokkokban. Nem kell tapasztalat, ingyenes a betanítás. Stúdió Budapes…",
+    "image": "https://raw.githubusercontent.com/imprkii17-create/bloom-social-agent/main/posts/2026-12-20-faq-quick-answers/image.jpg",
+    "permalink": "https://www.instagram.com/p/DhK3YZpH_mc/",
+    "published_at": "2026-12-20T12:07:00+00:00",
+    "error": null
+   },
+   {
+    "id": "2026-12-20-work-around-your-life",
+    "status": "published",
+    "type": "image",
+    "scheduled_at": "2026-12-20 08:30",
+    "when": "2026-12-20T08:30+01:00",
+    "caption": "Online modell állás, ami az életedhez igazodik, nem fordítva. Diákként, szülőként vagy két állás között: a beosztásodat te alakítod. Jelentkezés: link a bioban…",
+    "image": "https://raw.githubusercontent.com/imprkii17-create/bloom-social-agent/main/posts/2026-12-20-work-around-your-life/image.jpg",
+    "permalink": "https://www.instagram.com/p/DhKb8BElqOf/",
+    "published_at": "2026-12-20T08:07:10+00:00",
+    "error": null
+   },
+   {
+    "id": "2026-12-19-questions-before-applying",
+    "status": "published",
+    "type": "image",
+    "scheduled_at": "2026-12-19 19:30",
+    "when": "2026-12-19T19:30+01:00",
+    "caption": "Online modell munka, de még vannak kérdéseid? A weboldalunk GYIK-jében őszinte válaszokat találsz. Hogyan működik, mennyi időt kér, mi történik az adataiddal:…",
+    "image": "https://raw.githubusercontent.com/imprkii17-create/bloom-social-agent/main/posts/2026-12-19-questions-before-applying/image.jpg",
+    "permalink": "https://www.instagram.com/p/DhJBU7YibBG/",
+    "published_at": "2026-12-19T18:55:24+00:00",
+    "error": null
+   },
+   {
+    "id": "2026-12-19-first-week-steps",
+    "status": "published",
+    "type": "image",
+    "scheduled_at": "2026-12-19 13:00",
+    "when": "2026-12-19T13:00+01:00",
+    "caption": "Nem kell tapasztalat. Ez az első heted online modellként nálunk: 1. Kitöltöd az űrlapot: két perc, egy fotó. 2. Egyeztetsz a csapattal. 3. Ingyenes betanítást…",
+    "image": "https://raw.githubusercontent.com/imprkii17-create/bloom-social-agent/main/posts/2026-12-19-first-week-steps/image.jpg",
+    "permalink": "https://www.instagram.com/p/DhISm5_DS01/",
+    "published_at": "2026-12-19T12:07:10+00:00",
+    "error": null
+   },
+   {
+    "id": "2026-12-19-studio-light",
+    "status": "published",
+    "type": "image",
+    "scheduled_at": "2026-12-19 08:30",
+    "when": "2026-12-19T08:30+01:00",
+    "caption": "Streamelő modell munka profi stúdióban: Budapest V. kerületében, a Szent István-bazilika közelében. Profi fény és felszerelés vár. Jelentkezés: link a bioban ·…",
+    "image": "https://raw.githubusercontent.com/imprkii17-create/bloom-social-agent/main/posts/2026-12-19-studio-light/image.jpg",
+    "permalink": "https://www.instagram.com/p/DhH3Jzym-P-/",
+    "published_at": "2026-12-19T08:07:16+00:00",
+    "error": null
+   }
+  ],
+  "next": null,
+  "unreadable": [],
+  "drafts_next_7_days": []
+ },
+ "instagram": {
+  "configured": true,
+  "week": {
+   "generated_at": "2026-12-28T17:46+00:00",
+   "days": 7,
+   "report": "reports/2026-W53.md",
+   "followers": 6,
+   "account": {},
+   "posts": [],
+   "best": null
+  },
+  "live": {
+   "username": "bloommodelsagency",
+   "followers": 6,
+   "media_count": 80,
+   "fetched_at": "2027-01-02T16:48+01:00"
+  },
+  "token": {
+   "expires_at": "2100-01-01T00:00:00+00:00",
+   "days_left": 26661
+  }
+ },
+ "seo": {
+  "created": "2027-01-01T17:01+01:00",
+  "scores": {
+   "Website": 50,
+   "Speed": 94,
+   "Google Search": 94,
+   "Instagram": 94,
+   "AI search": 100
+  },
+  "findings": [
+   {
+    "area": "Website",
+    "severity": "critical",
+    "title": "The Google for Jobs listing has expired",
+    "page": "https://bloommodels.hu/",
+    "fix": "Update job_posting.valid_through in site/src/site.yaml, or turn it off."
+   },
+   {
+    "area": "Website",
+    "severity": "critical",
+    "title": "The Google for Jobs listing has expired",
+    "page": "https://bloommodels.hu/en/",
+    "fix": "Update job_posting.valid_through in site/src/site.yaml, or turn it off."
+   },
+   {
+    "area": "Google Search",
+    "severity": "warning",
+    "title": "Google hasn't indexed this page: Discovered - currently not indexed",
+    "page": "https://bloommodels.hu/en/",
+    "fix": "In Search Console use URL inspection → Request indexing. New sites take days to weeks."
+   },
+   {
+    "area": "Instagram",
+    "severity": "warning",
+    "title": "Nothing approved for the next 7 days",
+    "page": "",
+    "fix": "Approve drafts (or merge the agent's weekly pull request) so the account stays active."
+   },
+   {
+    "area": "Speed",
+    "severity": "warning",
+    "title": "Main content appears after 3.2s on mobile (test run)",
+    "page": "https://bloommodels.hu/",
+    "fix": "Under 2.5s is 'good'. Usually: smaller hero image, fewer render-blocking files."
+   }
+  ],
+  "counts": {
+   "critical": 2,
+   "warning": 3,
+   "info": 0
+  },
+  "search": {
+   "start": "2026-12-02",
+   "end": "2026-12-29",
+   "clicks": 8.0,
+   "impressions": 159.0,
+   "ctr": 0.050314465408805034,
+   "position": 22.59119496855346,
+   "prev_clicks": 13.0,
+   "prev_impressions": 212.0,
+   "queries": [
+    {
+     "keys": [
+      "webcam modell"
+     ],
+     "clicks": 1.0,
+     "impressions": 21.0,
+     "ctr": 0.047619047619047616,
+     "position": 23.61904761904762
+    },
+    {
+     "keys": [
+      "webcam modellek"
+     ],
+     "clicks": 0.0,
+     "impressions": 15.0,
+     "ctr": 0.0,
+     "position": 14.6
+    },
+    {
+     "keys": [
+      "webcam munka"
+     ],
+     "clicks": 0.0,
+     "impressions": 14.0,
+     "ctr": 0.0,
+     "position": 27.0
+    },
+    {
+     "keys": [
+      "online modell"
+     ],
+     "clicks": 0.0,
+     "impressions": 12.0,
+     "ctr": 0.0,
+     "position": 27.5
+    },
+    {
+     "keys": [
+      "webkamerás munka otthonról"
+     ],
+     "clicks": 0.0,
+     "impressions": 10.0,
+     "ctr": 0.0,
+     "position": 27.4
+    },
+    {
+     "keys": [
+      "webkamerás munka"
+     ],
+     "clicks": 0.0,
+     "impressions": 9.0,
+     "ctr": 0.0,
+     "position": 28.11111111111111
+    },
+    {
+     "keys": [
+      "online modell munka"
+     ],
+     "clicks": 0.0,
+     "impressions": 8.0,
+     "ctr": 0.0,
+     "position": 29.125
+    },
+    {
+     "keys": [
+      "bloom models"
+     ],
+     "clicks": 2.0,
+     "impressions": 4.0,
+     "ctr": 0.5,
+     "position": 23.75
+    },
+    {
+     "keys": [
+      "plus size modell munka"
+     ],
+     "clicks": 0.0,
+     "impressions": 3.0,
+     "ctr": 0.0,
+     "position": 64.0
+    },
+    {
+     "keys": [
+      "internetes modell"
+     ],
+     "clicks": 0.0,
+     "impressions": 1.0,
+     "ctr": 0.0,
+     "position": 23.0
+    },
+    {
+     "keys": [
+      "modell munka"
+     ],
+     "clicks": 0.0,
+     "impressions": 1.0,
+     "ctr": 0.0,
+     "position": 83.0
+    }
+   ],
+   "pages": [
+    {
+     "keys": [
+      "https://bloommodels.hu/"
+     ],
+     "clicks": 4.0,
+     "impressions": 47.0,
+     "ctr": 0.0851063829787234,
+     "position": 29.78723404255319
+    },
+    {
+     "keys": [
+      "https://bloommodels.hu/webkameras-modell-munka/"
+     ],
+     "clicks": 4.0,
+     "impressions": 117.0,
+     "ctr": 0.03418803418803419,
+     "position": 19.034188034188034
+    }
+   ],
+   "countries": [
+    {
+     "keys": [
+      "hun"
+     ],
+     "clicks": 8.0,
+     "impressions": 155.0,
+     "ctr": 0.05161290322580645,
+     "position": 22.096774193548388
+    },
+    {
+     "keys": [
+      "isr"
+     ],
+     "clicks": 0.0,
+     "impressions": 1.0,
+     "ctr": 0.0,
+     "position": 92.0
+    },
+    {
+     "keys": [
+      "mar"
+     ],
+     "clicks": 0.0,
+     "impressions": 1.0,
+     "ctr": 0.0,
+     "position": 73.0
+    },
+    {
+     "keys": [
+      "usa"
+     ],
+     "clicks": 0.0,
+     "impressions": 2.0,
+     "ctr": 0.0,
+     "position": 1.0
+    }
+   ],
+   "striking_distance": [
+    {
+     "keys": [
+      "webcam modellek"
+     ],
+     "clicks": 0.0,
+     "impressions": 15.0,
+     "ctr": 0.0,
+     "position": 14.6
+    }
+   ],
+   "low_ctr": [],
+   "new_queries": [
+    "webcam modellek",
+    "webcam munka",
+    "bloom models",
+    "plus size modell munka"
+   ]
+  },
+  "speed": [
+   {
+    "url": "https://bloommodels.hu/",
+    "strategy": "mobile",
+    "score": 94,
+    "lcp_ms": 3152.5,
+    "cls": 0.0192160219095053,
+    "error": ""
+   },
+   {
+    "url": "https://bloommodels.hu/",
+    "strategy": "desktop",
+    "score": 100,
+    "lcp_ms": 641.0,
+    "cls": 0.011427286243786304,
+    "error": ""
+   },
+   {
+    "url": "https://bloommodels.hu/en/",
+    "strategy": "mobile",
+    "score": 100,
+    "lcp_ms": 943.0,
+    "cls": 0.002787361000544036,
+    "error": ""
+   },
+   {
+    "url": "https://bloommodels.hu/en/",
+    "strategy": "desktop",
+    "score": 100,
+    "lcp_ms": 370.0,
+    "cls": 0.0001428002231253486,
+    "error": ""
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-10-12",
+    "scores": {
+     "Website": 100,
+     "Speed": 98,
+     "Google Search": 93,
+     "Instagram": 99,
+     "AI search": 94
+    },
+    "impressions": 0,
+    "clicks": 0,
+    "speed": {}
+   },
+   {
+    "date": "2026-10-12",
+    "scores": {
+     "Website": 100,
+     "Speed": 88,
+     "Google Search": 93,
+     "Instagram": 99,
+     "AI search": 100
+    },
+    "impressions": 0,
+    "clicks": 0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 96,
+     "desktop:https://bloommodels.hu/": 100,
+     "mobile:https://bloommodels.hu/en/": 91,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2026-10-16",
+    "scores": {
+     "Website": 100,
+     "Speed": 94,
+     "Google Search": 94,
+     "Instagram": 98,
+     "AI search": 100
+    },
+    "impressions": 5.0,
+    "clicks": 2.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 96,
+     "desktop:https://bloommodels.hu/": 99,
+     "mobile:https://bloommodels.hu/en/": 95,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2026-10-23",
+    "scores": {
+     "Website": 100,
+     "Speed": 94,
+     "Google Search": 94,
+     "Instagram": 98,
+     "AI search": 100
+    },
+    "impressions": 10.0,
+    "clicks": 4.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 99,
+     "desktop:https://bloommodels.hu/": 99,
+     "mobile:https://bloommodels.hu/en/": 90,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2026-10-30",
+    "scores": {
+     "Website": 100,
+     "Speed": 100,
+     "Google Search": 94,
+     "Instagram": 93,
+     "AI search": 100
+    },
+    "impressions": 28.0,
+    "clicks": 4.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 100,
+     "desktop:https://bloommodels.hu/": 100,
+     "mobile:https://bloommodels.hu/en/": 97,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2026-11-06",
+    "scores": {
+     "Website": 100,
+     "Speed": 100,
+     "Google Search": 94,
+     "Instagram": 93,
+     "AI search": 100
+    },
+    "impressions": 125.0,
+    "clicks": 10.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 97,
+     "desktop:https://bloommodels.hu/": 100,
+     "mobile:https://bloommodels.hu/en/": 100,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2026-11-13",
+    "scores": {
+     "Website": 100,
+     "Speed": 100,
+     "Google Search": 94,
+     "Instagram": 93,
+     "AI search": 100
+    },
+    "impressions": 230.0,
+    "clicks": 13.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 97,
+     "desktop:https://bloommodels.hu/": 99,
+     "mobile:https://bloommodels.hu/en/": 100,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2026-12-04",
+    "scores": {
+     "Website": 82,
+     "Speed": 100,
+     "Google Search": 94,
+     "Instagram": 98,
+     "AI search": 100
+    },
+    "impressions": 212.0,
+    "clicks": 13.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 98,
+     "desktop:https://bloommodels.hu/": 100,
+     "mobile:https://bloommodels.hu/en/": 100,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2026-12-10",
+    "scores": {
+     "Website": 88,
+     "Speed": 88,
+     "Google Search": 88,
+     "Instagram": 98,
+     "AI search": 100
+    },
+    "impressions": 142.0,
+    "clicks": 13.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 92,
+     "desktop:https://bloommodels.hu/": 100,
+     "mobile:https://bloommodels.hu/en/": 97,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2026-12-12",
+    "scores": {
+     "Website": 88,
+     "Speed": 100,
+     "Google Search": 88,
+     "Instagram": 98,
+     "AI search": 100
+    },
+    "impressions": 121.0,
+    "clicks": 12.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 99,
+     "desktop:https://bloommodels.hu/": 100,
+     "mobile:https://bloommodels.hu/en/": 100,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "scores": {
+     "Website": 88,
+     "Speed": 94,
+     "Google Search": 88,
+     "Instagram": 99,
+     "AI search": 100
+    },
+    "impressions": 83.0,
+    "clicks": 10.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 100,
+     "desktop:https://bloommodels.hu/": 100,
+     "mobile:https://bloommodels.hu/en/": 97,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "scores": {
+     "Website": 88,
+     "Speed": 94,
+     "Google Search": 88,
+     "Instagram": 94,
+     "AI search": 100
+    },
+    "impressions": 99.0,
+    "clicks": 6.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 99,
+     "desktop:https://bloommodels.hu/": 100,
+     "mobile:https://bloommodels.hu/en/": 93,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "scores": {
+     "Website": 50,
+     "Speed": 94,
+     "Google Search": 94,
+     "Instagram": 94,
+     "AI search": 100
+    },
+    "impressions": 159.0,
+    "clicks": 8.0,
+    "speed": {
+     "mobile:https://bloommodels.hu/": 94,
+     "desktop:https://bloommodels.hu/": 100,
+     "mobile:https://bloommodels.hu/en/": 100,
+     "desktop:https://bloommodels.hu/en/": 100
+    }
+   }
+  ]
+ },
+ "marketing": {
+  "week": "2027-W01",
+  "mode": "library",
+  "summary": "Rule-based plan (no Claude API key): next week's posts come from the ready-made library, and the recommendations below come straight from the SEO and Instagram checks.",
+  "bottleneck": "unknown",
+  "bottleneck_reason": "No Instagram numbers yet.",
+  "wins": [],
+  "problems": [
+   "Website: The Google for Jobs listing has expired — Update job_posting.valid_through in site/src/site.yaml, or turn it off.",
+   "Website: The Google for Jobs listing has expired — Update job_posting.valid_through in site/src/site.yaml, or turn it off."
+  ],
+  "decisions": [
+   "Website: The Google for Jobs listing has expired — Update job_posting.valid_through in site/src/site.yaml, or turn it off.",
+   "Website: The Google for Jobs listing has expired — Update job_posting.valid_through in site/src/site.yaml, or turn it off."
+  ],
+  "reels": [
+   {
+    "title": "Myth vs. reality (5 seconds each)",
+    "hook": "„Ezt mindenki hiszi az online modell munkáról…”",
+    "shots": [
+     "Text on screen: myth 1 → reality",
+     "Studio detail shots between myths",
+     "End card: link a bióban · 18+"
+    ],
+    "caption_idea": "3 tévhit, amit minden héten hallunk."
+   },
+   {
+    "title": "Studio walk-through",
+    "hook": "„Így néz ki egy profi streamelő stúdió Budapesten”",
+    "shots": [
+     "Door opens to the studio",
+     "Lights switching on",
+     "Camera + laptop setup",
+     "Window view toward the Basilica"
+    ],
+    "caption_idea": "Profi fények, profi technika — neked csak jönnöd kell."
+   }
+  ],
+  "stories": [
+   "Poll: „Mi tartana vissza attól, hogy kipróbáld?” (tapasztalat / diszkréció / idő / más)",
+   "Behind the scenes: 10 seconds of the studio lights going on",
+   "Question box: „Kérdezz bármit az online modell munkáról” — answer 3 in Stories, best one becomes a FAQ entry",
+   "Repost today's feed post with a „link a bióban” sticker"
+  ],
+  "experiments": [],
+  "posts_pr": "https://github.com/imprkii17-create/bloom-social-agent/pull/19",
+  "site_pr": "",
+  "spend_usd": 0.0,
+  "brief": "reports/marketing/2027-W01.md"
+ },
+ "funnel": [
+  {
+   "week": "2026-W42",
+   "applications": 1,
+   "replied_24h": 1,
+   "interviews": 0,
+   "started": 0,
+   "top_referrer": "",
+   "by_source": {
+    "google_ads": 0,
+    "meta_ads": 0,
+    "referral": 0,
+    "instagram_organic": 0,
+    "other": 1
+   },
+   "spend": {
+    "google_ads": 0,
+    "meta_ads": 0,
+    "referral_bonus": 0
+   },
+   "notes": "First application (organic, found the site online). Phone call planned this week."
+  }
+ ],
+ "attention": [
+  {
+   "level": "warning",
+   "text": "Nothing is scheduled for the next two weeks."
+  },
+  {
+   "level": "critical",
+   "text": "2 critical SEO problem(s) in the latest report."
+  },
+  {
+   "level": "info",
+   "text": "Website: The Google for Jobs listing has expired — Update job_posting.valid_through in site/src/site.yaml, or turn it off."
+  },
+  {
+   "level": "info",
+   "text": "Website: The Google for Jobs listing has expired — Update job_posting.valid_through in site/src/site.yaml, or turn it off."
+  }
+ ]
+}
